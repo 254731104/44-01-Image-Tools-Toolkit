@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Instagram Requirements</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Recommended sizes for different post types</text>
+  <rect x="50" y="100" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Feed Posts</text>
+  <text x="225" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">1080 x 1080 (1:1)</text>
+  <text x="225" y="185" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">1080 x 1350 (4:5)</text>
+  <text x="225" y="225" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Square or portrait orientation</text>
+  <rect x="450" y="100" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="625" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Stories</text>
+  <text x="625" y="165" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="12">1080 x 1920 (9:16)</text>
+  <text x="625" y="225" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Full vertical screen</text>
+  <rect x="50" y="320" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="225" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Reels</text>
+  <text x="225" y="385" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">1080 x 1920 (9:16)</text>
+  <text x="225" y="425" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Vertical video format</text>
+  <rect x="450" y="320" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#667eea" stroke-width="2"/>
+  <text x="625" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">IGTV</text>
+  <text x="625" y="385" text-anchor="middle" fill="#667eea" font-family="Arial,sans-serif" font-size="12">1080 x 1920 (9:16)</text>
+  <text x="625" y="425" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Long-form videos</text>
+</svg>

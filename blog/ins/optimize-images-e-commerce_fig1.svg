@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a9e"/>
+      <stop offset="100%" style="stop-color:#fecfef"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">E-commerce Images</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Optimize Product Photos for Better Sales</text>
+  <rect x="50" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="400" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Before</text>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">After</text>
+  <rect x="100" y="200" width="250" height="180" rx="8" fill="#FF6B6B"/>
+  <circle cx="225" cy="290" r="30" fill="rgba(255,255,255,0.3)"/>
+  <text x="225" y="295" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Product</text>
+  <text x="225" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Large file</text>
+  <text x="225" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Slow loading</text>
+  <rect x="450" y="200" width="250" height="180" rx="8" fill="#4ECDC4"/>
+  <circle cx="575" cy="290" r="30" fill="rgba(255,255,255,0.3)"/>
+  <text x="575" y="295" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Product</text>
+  <text x="575" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Optimized</text>
+  <text x="575" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Fast loading</text>
+  <rect x="50" y="430" width="700" height="120" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Optimization Checklist</text>
+  <text x="150" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Compress</text>
+  <text x="300" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Resize</text>
+  <text x="450" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Watermark</text>
+  <text x="600" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Format</text>
+</svg>

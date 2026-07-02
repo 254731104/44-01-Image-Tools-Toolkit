@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a"/>
+      <stop offset="100%" style="stop-color:#fee140"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Upload Success</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Your image is ready to share</text>
+  <rect x="50" y="100" width="700" height="450" rx="12" fill="#4ECDC4" fill-opacity="0.2" stroke="#4ECDC4" stroke-width="2"/>
+  <rect x="80" y="130" width="640" height="200" rx="8" fill="rgba(255,255,255,0.05)" stroke="#4ECDC4" stroke-width="1"/>
+  <text x="400" y="230" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14">Optimized Image</text>
+  <text x="400" y="250" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">520 KB | 1080 x 1080</text>
+  <rect x="80" y="350" width="640" height="80" rx="8" fill="#4ECDC4"/>
+  <text x="400" y="395" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">✅ Upload Successful!</text>
+  <text x="400" y="415" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Ready to post on Instagram</text>
+</svg>

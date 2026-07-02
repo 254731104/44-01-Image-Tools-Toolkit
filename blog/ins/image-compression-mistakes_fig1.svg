@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a9e"/>
+      <stop offset="100%" style="stop-color:#fecfef"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Compression Mistakes</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Avoid These Common Errors</text>
+  <rect x="50" y="120" width="350" height="160" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">❌ Over-compression</text>
+  <text x="225" y="200" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Quality loss, artifacts, blurriness</text>
+  <rect x="400" y="120" width="350" height="160" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">❌ Wrong Format</text>
+  <text x="575" y="200" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">PNG for photos, JPG for logos</text>
+  <rect x="50" y="300" width="350" height="160" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="345" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">❌ Ignoring Metadata</text>
+  <text x="225" y="380" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">GPS data, EXIF info bloat</text>
+  <rect x="400" y="300" width="350" height="160" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="575" y="345" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">❌ Skipping Preview</text>
+  <text x="575" y="380" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Always check before publishing</text>
+  <rect x="50" y="480" width="700" height="80" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="400" y="520" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">✓ Solution: Use our online tools for proper compression</text>
+</svg>

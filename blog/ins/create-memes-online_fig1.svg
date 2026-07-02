@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a"/>
+      <stop offset="100%" style="stop-color:#fee140"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Create Memes Online</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Make Viral Memes with Custom Text</text>
+  <rect x="50" y="120" width="700" height="350" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="100" y="150" width="600" height="280" rx="12" fill="rgba(255,255,255,0.15)" stroke="#4ECDC4" stroke-width="3"/>
+  <text x="400" y="220" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">TOP TEXT</text>
+  <circle cx="400" cy="320" r="60" fill="rgba(255,255,255,0.2)"/>
+  <text x="400" y="325" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16">Image</text>
+  <text x="400" y="400" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">BOTTOM TEXT</text>
+  <rect x="50" y="500" width="700" height="50" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="80" y="510" width="120" height="30" rx="15" fill="#FF6B6B"/>
+  <text x="140" y="532" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Choose Template</text>
+  <rect x="220" y="510" width="120" height="30" rx="15" fill="#4ECDC4"/>
+  <text x="280" y="532" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Add Text</text>
+  <rect x="360" y="510" width="120" height="30" rx="15" fill="#45B7D1"/>
+  <text x="420" y="532" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Customize</text>
+  <rect x="500" y="510" width="120" height="30" rx="15" fill="#F39C12"/>
+  <text x="560" y="532" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Download</text>
+</svg>

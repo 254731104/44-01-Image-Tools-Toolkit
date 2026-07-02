@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a18cd1"/>
+      <stop offset="100%" style="stop-color:#fbc2eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Meme Text Editing</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Customize text styles and positions</text>
+  <rect x="50" y="100" width="700" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="80" y="130" width="640" height="150" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="205" text-anchor="middle" fill="white" font-family="Impact,sans-serif" font-size="36">TOP TEXT HERE</text>
+  <text x="400" y="265" text-anchor="middle" fill="white" font-family="Impact,sans-serif" font-size="36">BOTTOM TEXT HERE</text>
+  <rect x="80" y="300" width="200" height="100" rx="8" fill="#FF6B6B" fill-opacity="0.2" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="180" y="340" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Font Selection</text>
+  <text x="180" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Impact, Arial, Comic</text>
+  <rect x="300" y="300" width="200" height="100" rx="8" fill="#FFE66D" fill-opacity="0.2" stroke="#FFE66D" stroke-width="2"/>
+  <text x="400" y="340" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Text Size</text>
+  <text x="400" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Adjustable 12-72px</text>
+  <rect x="500" y="300" width="220" height="100" rx="8" fill="#4ECDC4" fill-opacity="0.2" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="610" y="340" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Text Color</text>
+  <text x="610" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">White, black, custom</text>
+</svg>

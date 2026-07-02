@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Color Correction</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Learn the Basics of Photo Color Adjustment</text>
+  <rect x="50" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="400" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Before</text>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">After</text>
+  <rect x="100" y="200" width="250" height="180" rx="8" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="225" cy="290" r="40" fill="rgba(200,150,150,0.3)"/>
+  <rect x="205" y="280" width="40" height="20" rx="3" fill="rgba(200,150,150,0.4)"/>
+  <text x="225" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Washed out colors</text>
+  <text x="225" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Poor contrast</text>
+  <rect x="450" y="200" width="250" height="180" rx="8" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="575" cy="290" r="40" fill="rgba(255,200,150,0.3)"/>
+  <rect x="555" y="280" width="40" height="20" rx="3" fill="rgba(255,200,150,0.4)"/>
+  <text x="575" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Vibrant colors</text>
+  <text x="575" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Balanced contrast</text>
+  <rect x="50" y="430" width="700" height="120" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Color Correction Tools</text>
+  <rect x="80" y="480" width="100" height="30" rx="15" fill="#FF6B6B"/>
+  <text x="130" y="502" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Brightness</text>
+  <rect x="200" y="480" width="100" height="30" rx="15" fill="#4ECDC4"/>
+  <text x="250" y="502" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Contrast</text>
+  <rect x="320" y="480" width="100" height="30" rx="15" fill="#45B7D1"/>
+  <text x="370" y="502" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Saturation</text>
+  <rect x="440" y="480" width="100" height="30" rx="15" fill="#F39C12"/>
+  <text x="490" y="502" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Hue</text>
+  <rect x="560" y="480" width="100" height="30" rx="15" fill="#9B59B6"/>
+  <text x="610" y="502" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">White Balance</text>
+</svg>

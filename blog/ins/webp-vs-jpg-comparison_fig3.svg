@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#45B7D1"/>
+      <stop offset="100%" style="stop-color:#2980B9"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Browser Support</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">JPG vs WebP compatibility</text>
+  <rect x="50" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">JPG Support</text>
+  <rect x="80" y="165" width="290" height="30" rx="4" fill="#4ECDC4"/>
+  <text x="225" y="187" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">100% ALL BROWSERS</text>
+  <text x="225" y="215" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Every browser ever made</text>
+  <text x="225" y="240" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Email clients supported</text>
+  <text x="225" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Legacy systems compatible</text>
+  <rect x="80" y="300" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="145" y="345" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Chrome</text>
+  <rect x="230" y="300" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="295" y="345" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Firefox</text>
+  <rect x="80" y="400" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="145" y="445" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Safari</text>
+  <rect x="230" y="400" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="295" y="445" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Edge</text>
+  <rect x="400" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="575" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">WebP Support</text>
+  <rect x="430" y="165" width="280" height="30" rx="4" fill="#FFE66D"/>
+  <text x="575" y="187" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">95%+ MODERN BROWSERS</text>
+  <text x="575" y="215" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Safari 14+ supported</text>
+  <text x="575" y="240" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">All major browsers 2021+</text>
+  <text x="575" y="265" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Use &lt;picture&gt; for fallback</text>
+  <rect x="430" y="300" width="130" height="80" rx="6" fill="#4ECDC4" fill-opacity="0.3"/>
+  <text x="495" y="345" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Chrome ✓</text>
+  <rect x="580" y="300" width="130" height="80" rx="6" fill="#4ECDC4" fill-opacity="0.3"/>
+  <text x="645" y="345" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Firefox ✓</text>
+  <rect x="430" y="400" width="130" height="80" rx="6" fill="#4ECDC4" fill-opacity="0.3"/>
+  <text x="495" y="445" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Safari ✓</text>
+  <rect x="580" y="400" width="130" height="80" rx="6" fill="#4ECDC4" fill-opacity="0.3"/>
+  <text x="645" y="445" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Edge ✓</text>
+</svg>

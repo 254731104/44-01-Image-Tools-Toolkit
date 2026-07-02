@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a"/>
+      <stop offset="100%" style="stop-color:#fee140"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Photo Watermark Guide</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Protect Your Photos from Unauthorized Use</text>
+  <rect x="50" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="400" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Before</text>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">After</text>
+  <rect x="100" y="200" width="250" height="180" rx="8" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="225" cy="290" r="40" fill="rgba(255,255,255,0.2)"/>
+  <rect x="205" y="280" width="40" height="20" rx="3" fill="rgba(255,255,255,0.3)"/>
+  <rect x="450" y="200" width="250" height="180" rx="8" fill="rgba(255,255,255,0.15)"/>
+  <circle cx="575" cy="290" r="40" fill="rgba(255,255,255,0.2)"/>
+  <rect x="555" y="280" width="40" height="20" rx="3" fill="rgba(255,255,255,0.3)"/>
+  <rect x="520" y="340" width="110" height="30" rx="4" fill="rgba(0,0,0,0.4)"/>
+  <text x="575" y="362" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14">© MyWatermark</text>
+  <text x="225" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Original Photo</text>
+  <text x="225" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">No protection</text>
+  <text x="575" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Watermarked</text>
+  <text x="575" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Copyright protected</text>
+  <rect x="50" y="430" width="700" height="120" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Watermark Placement Options</text>
+  <circle cx="100" cy="480" r="8" fill="#4ECDC4"/>
+  <text x="120" y="485" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Top-Left</text>
+  <circle cx="700" cy="480" r="8" fill="#4ECDC4"/>
+  <text x="720" y="485" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Top-Right</text>
+  <circle cx="100" cy="520" r="8" fill="#4ECDC4"/>
+  <text x="120" y="525" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Bottom-Left</text>
+  <circle cx="700" cy="520" r="8" fill="#4ECDC4"/>
+  <text x="720" y="525" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Bottom-Right</text>
+  <circle cx="400" cy="500" r="12" fill="#FF6B6B"/>
+  <text x="420" y="505" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Center (Recommended)</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a9e"/>
+      <stop offset="100%" style="stop-color:#fecfef"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Export Options</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Save Your Transparent Images</text>
+  <rect x="50" y="120" width="350" height="350" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="400" y="120" width="350" height="350" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">PNG</text>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">WebP</text>
+  <text x="225" y="210" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Full transparency</text>
+  <text x="225" y="240" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Widely supported</text>
+  <text x="225" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Lossless quality</text>
+  <text x="225" y="300" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">âœ?Larger file</text>
+  <text x="575" y="210" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Smaller file</text>
+  <text x="575" y="240" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Supports transparency</text>
+  <text x="575" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Modern browsers</text>
+  <text x="575" y="300" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">âœ?Limited support</text>
+</svg>

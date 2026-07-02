@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#43e97b"/>
+      <stop offset="100%" style="stop-color:#38f9d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Export & Share</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Save and share your memes</text>
+  <rect x="50" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Save Options</text>
+  <rect x="80" y="165" width="290" height="200" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="225" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">PNG - High quality</text>
+  <text x="225" y="225" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">JPG - Small file</text>
+  <text x="225" y="245" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">GIF - Animated</text>
+  <text x="225" y="265" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">WebP - Modern format</text>
+  <rect x="80" y="380" width="290" height="50" rx="6" fill="#FF6B6B"/>
+  <text x="225" y="410" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Download Meme</text>
+  <rect x="450" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="625" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Share Options</text>
+  <rect x="480" y="165" width="290" height="200" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="625" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Instagram</text>
+  <text x="625" y="225" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Facebook</text>
+  <text x="625" y="245" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Twitter</text>
+  <text x="625" y="265" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Copy Link</text>
+  <rect x="480" y="380" width="290" height="50" rx="6" fill="#4ECDC4"/>
+  <text x="625" y="410" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Share Now</text>
+</svg>

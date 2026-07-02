@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2193b0"/>
+      <stop offset="100%" style="stop-color:#6dd5ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Format Comparison</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Best format for different use cases</text>
+  <rect x="50" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="160" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">JPEG</text>
+  <text x="160" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">Lossy compression</text>
+  <rect x="70" y="190" width="180" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="160" y="235" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="11">Photographs</text>
+  <text x="160" y="255" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="10">Complex images</text>
+  <rect x="70" y="285" width="180" height="25" rx="4" fill="#4ECDC4"/>
+  <text x="160" y="302" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Small file size</text>
+  <rect x="70" y="315" width="180" height="25" rx="4" fill="#FF6B6B"/>
+  <text x="160" y="332" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">No transparency</text>
+  <rect x="290" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">PNG</text>
+  <text x="400" y="165" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="12">Lossless compression</text>
+  <rect x="310" y="190" width="180" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="235" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="11">Logos, icons</text>
+  <text x="400" y="255" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="10">Simple graphics</text>
+  <rect x="310" y="285" width="180" height="25" rx="4" fill="#4ECDC4"/>
+  <text x="400" y="302" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Supports transparency</text>
+  <rect x="310" y="315" width="180" height="25" rx="4" fill="#FF6B6B"/>
+  <text x="400" y="332" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Larger file size</text>
+  <rect x="530" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="640" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">WebP</text>
+  <text x="640" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">Modern format</text>
+  <rect x="550" y="190" width="180" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="640" y="235" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="11">Universal use</text>
+  <text x="640" y="255" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="10">Photos + graphics</text>
+  <rect x="550" y="285" width="180" height="25" rx="4" fill="#4ECDC4"/>
+  <text x="640" y="302" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Best compression</text>
+  <rect x="550" y="315" width="180" height="25" rx="4" fill="#FFE66D"/>
+  <text x="640" y="332" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Limited browser support</text>
+</svg>

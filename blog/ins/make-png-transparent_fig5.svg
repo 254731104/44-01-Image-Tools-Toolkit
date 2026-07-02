@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Transparency Use Cases</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">How to use transparent PNGs</text>
+  <rect x="50" y="100" width="350" height="200" rx="12" fill="#FF6B6B" fill-opacity="0.1" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Graphic Design</text>
+  <rect x="80" y="165" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="145" y="210" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Logos</text>
+  <text x="145" y="225" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="8">Any background</text>
+  <rect x="230" y="165" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="295" y="210" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Icons</text>
+  <text x="295" y="225" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="8">UI elements</text>
+  <rect x="400" y="100" width="350" height="200" rx="12" fill="#FFE66D" fill-opacity="0.1" stroke="#FFE66D" stroke-width="2"/>
+  <text x="575" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Web Design</text>
+  <rect x="430" y="165" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="495" y="210" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Buttons</text>
+  <text x="495" y="225" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="8">Hover effects</text>
+  <rect x="580" y="165" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="645" y="210" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Banners</text>
+  <text x="645" y="225" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="8">Overlay designs</text>
+  <rect x="50" y="320" width="350" height="200" rx="12" fill="#4ECDC4" fill-opacity="0.1" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="225" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Social Media</text>
+  <rect x="80" y="385" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="145" y="430" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Stickers</text>
+  <text x="145" y="445" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="8">Instagram stories</text>
+  <rect x="230" y="385" width="130" height="80" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="295" y="430" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Memes</text>
+  <text x="295" y="445" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="8">Custom overlays</text>
+  <rect x="400" y="320" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="575" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Presentations</text>
+  <rect x="430" y="385" width="290" height="40" rx="6" fill="#FFE66D" fill-opacity="0.2"/>
+  <text x="575" y="412" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Place images on any slide background</text>
+  <rect x="430" y="440" width="290" height="40" rx="6" fill="#4ECDC4" fill-opacity="0.2"/>
+  <text x="575" y="467" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">No white boxes around elements</text>
+</svg>

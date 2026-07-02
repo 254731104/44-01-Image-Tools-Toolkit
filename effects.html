@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Effects — Brightness, Contrast, Saturation, Blur — Image Tools Toolkit</title>
+    <meta name="description" content="Free online image effects editor. Adjust brightness, contrast, saturation, blur, and more. Real-time preview, 100% client-side.">
+    <link rel="canonical" href="https://image-tools-toolkit.pages.dev/effects.html">
+    <meta name="keywords" content="image effects, photo filters, brightness contrast, image adjustments, photo editor, image filter">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://image-tools-toolkit.pages.dev/effects.html">
+    <meta property="og:title" content="Image Effects & Filters — Adjust Brightness, Contrast">
+    <meta property="og:description" content="Adjust brightness, contrast, saturation, blur, hue of your images.">
+    <meta property="og:site_name" content="Image Tools Toolkit">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://image-tools-toolkit.pages.dev/effects.html">
+    <meta name="twitter:title" content="Image Effects & Filters — Adjust Brightness, Contrast">
+    <meta name="twitter:description" content="Adjust brightness, contrast, saturation, blur.">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QMYH6CFRKN"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QMYH6CFRKN');
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = {
+    darkMode: 'class',
+    theme: {
+        extend: {
+            colors: {
+                primary: '#3b82f6',
+                secondary: '#10b981',
+                dark: '#0f172a'
+            }
+        }
+    }
+}</script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        body { font-family: system-ui, sans-serif; }
+        .drop-zone { border: 2px dashed #cbd5e1; transition: all 0.3s; }
+        .drop-zone.dragover { border-color: #3b82f6; background: #eff6ff; }
+        .dark .drop-zone { border-color: #475569; }
+        .dark .drop-zone.dragover { background: #1e293b; }
+        .reset-btn { transition: all 0.2s; }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-dark text-gray-900 dark:text-white min-h-screen">
+    <header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="./index.html" class="text-2xl font-bold text-primary flex items-center gap-2">
+            <i data-lucide="image" class="w-7 h-7"></i>
+            Image Tools Toolkit
+        </a>
+        <div class="hidden md:flex items-center gap-4">
+            <a href="./compress.html" class="hover:text-primary transition">Compress</a>
+            <a href="./resize.html" class="hover:text-primary transition">Resize</a>
+            <a href="./crop.html" class="hover:text-primary transition">Crop</a>
+            <a href="./convert.html" class="hover:text-primary transition">Convert</a>
+            <a href="./rotate.html" class="hover:text-primary transition">Rotate</a>
+            <a href="./watermark.html" class="hover:text-primary transition">Watermark</a>
+            <a href="./effects.html" class="hover:text-primary transition">Effects</a>
+            <a href="./meme.html" class="hover:text-primary transition">Meme</a>
+            <a href="./blog/index.html" class="hover:text-primary transition">Blog</a>
+            <button id="darkModeToggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+        </div>
+        <div class="md:hidden flex items-center gap-2">
+            <button id="darkModeToggleMobile" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+            <button id="mobileMenuBtn" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Open menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden pb-4 px-4 space-y-2 border-t border-gray-200 dark:border-gray-700">
+        <a href="./compress.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Compress Image</a>
+        <a href="./resize.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Resize Image</a>
+        <a href="./crop.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Crop Image</a>
+        <a href="./convert.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Convert Format</a>
+        <a href="./rotate.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Rotate &amp; Flip</a>
+        <a href="./watermark.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Add Watermark</a>
+        <a href="./effects.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Image Effects</a>
+        <a href="./meme.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Meme Generator</a>
+        <a href="./blog/index.html" class="block px-4 py-2 text-primary font-medium hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Blog</a>
+    </div>
+</header>
+    <section class="bg-gray-100 dark:bg-gray-800 py-2">
+        <div class="container mx-auto px-4">
+            <nav class="text-sm flex items-center gap-2">
+                <a href="./index.html" class="text-primary hover:underline">Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-500">Effects</span>
+            </nav>
+        </div>
+    </section>
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <h1 class="text-3xl font-bold mb-2">Image Effects & Filters</h1>
+        <p class="text-gray-600 dark:text-gray-300 mb-8">Brighten, contrast, saturate, or blur your images with precision. Real-time preview as you adjust.</p>
+        
+        <div id="dropZone" class="drop-zone rounded-lg p-12 text-center cursor-pointer mb-8">
+            <i data-lucide="sparkles" class="w-16 h-16 mx-auto text-gray-400 mb-4"></i>
+            <p class="text-lg font-medium">Drop image here or click to select</p>
+            <input type="file" id="fileInput" accept="image/*" class="hidden">
+        </div>
+        
+        <div id="controls" class="bg-white dark:bg-gray-800 rounded-lg shadow p-6 mb-8">
+            <h3 class="font-semibold mb-4">Adjustments</h3>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div>
+                    <label class="block font-medium mb-1">Brightness: <span id="brightnessVal">100</span>%</label>
+                    <input type="range" id="brightness" min="0" max="200" value="100" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Contrast: <span id="contrastVal">100</span>%</label>
+                    <input type="range" id="contrast" min="0" max="200" value="100" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Saturation: <span id="saturationVal">100</span>%</label>
+                    <input type="range" id="saturation" min="0" max="200" value="100" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Blur: <span id="blurVal">0</span>px</label>
+                    <input type="range" id="blur" min="0" max="20" value="0" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Grayscale: <span id="grayscaleVal">0</span>%</label>
+                    <input type="range" id="grayscale" min="0" max="100" value="0" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Sepia: <span id="sepiaVal">0</span>%</label>
+                    <input type="range" id="sepia" min="0" max="100" value="0" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Invert: <span id="invertVal">0</span>%</label>
+                    <input type="range" id="invert" min="0" max="100" value="0" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Opacity: <span id="opacityVal">100</span>%</label>
+                    <input type="range" id="opacity" min="0" max="100" value="100" class="w-full">
+                </div>
+                <div class="md:col-span-2">
+                    <label class="block font-medium mb-1">Hue Rotate: <span id="hueVal">0</span>°</label>
+                    <input type="range" id="hue" min="0" max="360" value="0" class="w-full">
+                </div>
+            </div>
+            <div class="flex gap-4 mt-4">
+                <button id="resetBtn" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed" disabled>Reset All</button>
+                <button id="applyBtn" class="flex-1 bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed border-2 border-transparent" disabled>Apply & Download</button>
+            </div>
+        </div>
+        
+        <div id="previewSection" class="bg-white dark:bg-gray-800 rounded-lg shadow p-6 mb-8">
+            <h2 class="text-xl font-semibold mb-4">Real-time Preview</h2>
+            <div class="flex flex-col md:flex-row gap-4">
+                <div class="flex-1">
+                    <p class="text-sm text-gray-500 mb-2">Original</p>
+                    <img id="originalImg" class="rounded-lg w-full max-w-sm hidden" alt="Original">
+                    <div id="originalPlaceholder" class="bg-gray-200 dark:bg-gray-700 rounded-lg h-64 flex items-center justify-center text-gray-500">
+                        Original image
+                    </div>
+                </div>
+                <div class="flex-1">
+                    <p class="text-sm text-gray-500 mb-2">Preview</p>
+                    <img id="previewImg" class="rounded-lg w-full max-w-sm hidden" alt="Preview">
+                    <div id="previewPlaceholder" class="bg-gray-200 dark:bg-gray-700 rounded-lg h-64 flex items-center justify-center text-gray-500">
+                        Upload image to see real-time preview
+                    </div>
+                </div>
+            </div>
+            <a id="downloadBtn" class="block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg mt-4 transition cursor-not-allowed border-2 border-transparent" disabled>Download</a>
+        </div>
+        
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">How to Apply Image Effects</h2>
+            <p class="text-gray-700 dark:text-gray-300 mb-4">Image effects can dramatically transform your photos. Here's how to use each adjustment:</p>
+            <ul class="list-disc pl-6 space-y-2 text-gray-700 dark:text-gray-300">
+                <li><strong>Brightness</strong> — Lighten or darken the entire image. Great for fixing underexposed photos.</li>
+                <li><strong>Contrast</strong> — Enhance the difference between light and dark areas. Increases image depth.</li>
+                <li><strong>Saturation</strong> — Boost or mute colors. Lower saturation creates a vintage feel.</li>
+                <li><strong>Blur</strong> — Soften details. Useful for reducing noise or creating focus effects.</li>
+                <li><strong>Hue Rotate</strong> — Shift the entire color palette. Fun for artistic effects.</li>
+            </ul>
+        </section>
+        
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">FAQ</h2>
+            <details class="mb-3 border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">Do effects reduce image quality?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">Adjustments themselves don't reduce quality. Quality depends on your download format (PNG preserves quality better than JPEG).</p>
+            </details>
+            <details class="border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">Can I undo changes?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">Click "Reset All" to restore original values. The preview updates in real-time as you adjust.</p>
+            </details>
+        </section>
+        
+        <!-- Related Tools -->
+        <section class="mb-8 bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+            <h3 class="font-semibold mb-4">Related Tools</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <a href="./compress.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="compress" class="w-5 h-5 mx-auto mb-1"></i> Compress Image
+                </a>
+                <a href="./resize.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="arrow-expand" class="w-5 h-5 mx-auto mb-1"></i> Resize Image
+                </a>
+                <a href="./crop.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="scissors" class="w-5 h-5 mx-auto mb-1"></i> Crop Image
+                </a>
+                <a href="./watermark.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="shield" class="w-5 h-5 mx-auto mb-1"></i> Add Watermark
+                </a>
+            </div>
+        </section>
+
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4777085562103932" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </main>
+    
+    <footer class="bg-white dark:bg-gray-800 border-t py-8 text-center text-sm text-gray-500 mt-16">
+        <div class="container mx-auto px-4">
+            <p class="mb-4">&copy; 2026 Image Tools Toolkit</p>
+            <div class="flex justify-center gap-4">
+                <a href="./about.html" class="hover:text-primary">About</a>
+                <a href="./contact.html" class="hover:text-primary">Contact</a>
+                <a href="./privacy.html" class="hover:text-primary">Privacy</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const toggleBtn = document.getElementById('darkModeToggle');
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+        function toggleDarkMode() {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        }
+        if (toggleBtn) toggleBtn.addEventListener('click', toggleDarkMode);
+        const darkModeToggleMobile = document.getElementById('darkModeToggleMobile');
+        if (darkModeToggleMobile) darkModeToggleMobile.addEventListener('click', toggleDarkMode);
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+        
+        const sliders = ['brightness','contrast','saturation','blur','grayscale','sepia','invert','opacity','hue'];
+        const ids = ['brightnessVal','contrastVal','saturationVal','blurVal','grayscaleVal','sepiaVal','invertVal','opacityVal','hueVal'];
+        sliders.forEach((s,i) => {
+            document.getElementById(s).addEventListener('input', () => { 
+                document.getElementById(ids[i]).textContent = document.getElementById(s).value + (s === 'blur' ? 'px' : s === 'hue' ? '°' : '%'); 
+                updatePreview(); 
+            });
+        });
+        
+        document.getElementById('resetBtn').addEventListener('click', () => {
+            document.getElementById('brightness').value = 100;
+            document.getElementById('contrast').value = 100;
+            document.getElementById('saturation').value = 100;
+            document.getElementById('blur').value = 0;
+            document.getElementById('grayscale').value = 0;
+            document.getElementById('sepia').value = 0;
+            document.getElementById('invert').value = 0;
+            document.getElementById('opacity').value = 100;
+            document.getElementById('hue').value = 0;
+            sliders.forEach((s,i) => document.getElementById(ids[i]).textContent = document.getElementById(s).value + (s === 'blur' ? 'px' : s === 'hue' ? '°' : '%'));
+            updatePreview();
+        });
+        
+        let baseImage = null;
+        let operationHistory = [];
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const originalImg = document.getElementById('originalImg');
+        const previewImg = document.getElementById('previewImg');
+        const originalPlaceholder = document.getElementById('originalPlaceholder');
+        const previewPlaceholder = document.getElementById('previewPlaceholder');
+        const applyBtn = document.getElementById('applyBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const downloadBtn = document.getElementById('downloadBtn');
+        
+        dropZone.addEventListener('click', () => fileInput.click());
+        dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('dragover'); });
+        dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+        dropZone.addEventListener('drop', (e) => { e.preventDefault(); dropZone.classList.remove('dragover'); if (e.dataTransfer.files.length) loadImage(e.dataTransfer.files[0]); });
+        fileInput.addEventListener('change', (e) => { if (e.target.files.length) loadImage(e.target.files[0]); });
+        
+        function loadImage(file) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                baseImage = new Image();
+                baseImage.onload = () => {
+                    operationHistory = [{ brightness: 100, contrast: 100, saturation: 100, blur: 0, grayscale: 0, sepia: 0, invert: 0, opacity: 100, hue: 0 }];
+                    applyBtn.disabled = false;
+                    applyBtn.className = 'flex-1 bg-primary hover:bg-blue-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer border-2 border-transparent hover:border-blue-700';
+                    resetBtn.disabled = false;
+                    resetBtn.className = 'flex-1 bg-gray-500 hover:bg-gray-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer';
+                    originalImg.src = baseImage.src;
+                    originalImg.classList.remove('hidden');
+                    originalPlaceholder.classList.add('hidden');
+                    previewImg.src = baseImage.src;
+                    previewImg.classList.remove('hidden');
+                    previewPlaceholder.classList.add('hidden');
+                    updatePreview();
+                };
+                baseImage.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+        
+        function updatePreview() {
+            if (!baseImage) return;
+            const b = document.getElementById('brightness').value;
+            const c = document.getElementById('contrast').value;
+            const s = document.getElementById('saturation').value;
+            const bl = document.getElementById('blur').value;
+            const g = document.getElementById('grayscale').value;
+            const se = document.getElementById('sepia').value;
+            const i = document.getElementById('invert').value;
+            const o = document.getElementById('opacity').value;
+            const h = document.getElementById('hue').value;
+            previewImg.style.filter = `brightness(${b}%) contrast(${c}%) saturate(${s}%) blur(${bl}px) grayscale(${g}%) sepia(${se}%) invert(${i}%) opacity(${o}%) hue-rotate(${h}deg)`;
+        }
+        
+        function applyAndDownload() {
+            const b = document.getElementById('brightness').value;
+            const c = document.getElementById('contrast').value;
+            const s = document.getElementById('saturation').value;
+            const bl = document.getElementById('blur').value;
+            const g = document.getElementById('grayscale').value;
+            const se = document.getElementById('sepia').value;
+            const i = document.getElementById('invert').value;
+            const o = document.getElementById('opacity').value;
+            const h = document.getElementById('hue').value;
+            operationHistory.push({ brightness: parseInt(b), contrast: parseInt(c), saturation: parseInt(s), blur: parseInt(bl), grayscale: parseInt(g), sepia: parseInt(se), invert: parseInt(i), opacity: parseInt(o), hue: parseInt(h) });
+            
+            const canvas = document.createElement('canvas');
+            canvas.width = baseImage.width;
+            canvas.height = baseImage.height;
+            const ctx = canvas.getContext('2d');
+            ctx.filter = `brightness(${b}%) contrast(${c}%) saturate(${s}%) blur(${bl}px) grayscale(${g}%) sepia(${se}%) invert(${i}%) opacity(${o}%) hue-rotate(${h}deg)`;
+            ctx.drawImage(baseImage, 0, 0);
+            previewImg.src = canvas.toDataURL('image/png');
+            previewImg.style.filter = 'none';
+            downloadBtn.href = canvas.toDataURL('image/png');
+            downloadBtn.download = 'effects-applied.png';
+            downloadBtn.disabled = false;
+            downloadBtn.className = 'block text-center bg-secondary hover:bg-green-600 text-white font-semibold py-3 rounded-lg mt-4 transition cursor-pointer border-2 border-transparent hover:border-green-700';
+        }
+        
+        applyBtn.addEventListener('click', applyAndDownload);
+        
+        resetBtn.addEventListener('click', () => {
+            if (operationHistory.length <= 1) return;
+            operationHistory.pop();
+            const lastState = operationHistory[operationHistory.length - 1];
+            document.getElementById('brightness').value = lastState.brightness;
+            document.getElementById('contrast').value = lastState.contrast;
+            document.getElementById('saturation').value = lastState.saturation;
+            document.getElementById('blur').value = lastState.blur;
+            document.getElementById('grayscale').value = lastState.grayscale;
+            document.getElementById('sepia').value = lastState.sepia;
+            document.getElementById('invert').value = lastState.invert;
+            document.getElementById('opacity').value = lastState.opacity;
+            document.getElementById('hue').value = lastState.hue;
+            document.getElementById('brightnessVal').textContent = lastState.brightness + '%';
+            document.getElementById('contrastVal').textContent = lastState.contrast + '%';
+            document.getElementById('saturationVal').textContent = lastState.saturation + '%';
+            document.getElementById('blurVal').textContent = lastState.blur + 'px';
+            document.getElementById('grayscaleVal').textContent = lastState.grayscale + '%';
+            document.getElementById('sepiaVal').textContent = lastState.sepia + '%';
+            document.getElementById('invertVal').textContent = lastState.invert + '%';
+            document.getElementById('opacityVal').textContent = lastState.opacity + '%';
+            document.getElementById('hueVal').textContent = lastState.hue + '°';
+            updatePreview();
+            downloadBtn.disabled = true;
+            downloadBtn.className = 'block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg mt-4 transition cursor-not-allowed border-2 border-transparent';
+        });
+        
+        lucide.createIcons();
+    </script>
+</body>
+</html>

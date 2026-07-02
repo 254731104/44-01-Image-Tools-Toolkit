@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2193b0"/>
+      <stop offset="100%" style="stop-color:#6dd5ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Aspect Ratios</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Common ratios for different platforms</text>
+  <rect x="50" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="160" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">16:9</text>
+  <text x="160" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">Landscape</text>
+  <rect x="70" y="190" width="180" height="101" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="160" y="245" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">YouTube</text>
+  <text x="160" y="265" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="9">Video</text>
+  <rect x="290" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">1:1</text>
+  <text x="400" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">Square</text>
+  <rect x="310" y="190" width="180" height="180" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="285" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Instagram</text>
+  <text x="400" y="305" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="9">Pinterest</text>
+  <rect x="530" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="640" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">9:16</text>
+  <text x="640" y="165" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="12">Portrait</text>
+  <rect x="550" y="190" width="101" height="180" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="640" y="285" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">TikTok</text>
+  <text x="640" y="305" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="9">Reels</text>
+</svg>

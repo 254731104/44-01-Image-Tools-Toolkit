@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb"/>
+      <stop offset="100%" style="stop-color:#f5576c"/>
+    </linearGradient>
+    <linearGradient id="jpg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#FF6B6B"/>
+      <stop offset="100%" style="stop-color:#EE5A5A"/>
+    </linearGradient>
+    <linearGradient id="png" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4ECDC4"/>
+      <stop offset="100%" style="stop-color:#44A08D"/>
+    </linearGradient>
+    <linearGradient id="webp" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#45B7D1"/>
+      <stop offset="100%" style="stop-color:#2980B9"/>
+    </linearGradient>
+    <linearGradient id="gif" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F39C12"/>
+      <stop offset="100%" style="stop-color:#E67E22"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Image Formats Comparison</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">JPG vs PNG vs WebP vs GIF</text>
+  <rect x="50" y="120" width="160" height="280" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="250" y="120" width="160" height="280" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="450" y="120" width="160" height="280" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="650" y="120" width="100" height="280" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="70" y="140" width="120" height="80" rx="8" fill="url(#jpg)"/>
+  <text x="130" y="195" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">JPG</text>
+  <rect x="270" y="140" width="120" height="80" rx="8" fill="url(#png)"/>
+  <text x="330" y="195" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">PNG</text>
+  <rect x="470" y="140" width="120" height="80" rx="8" fill="url(#webp)"/>
+  <text x="530" y="195" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">WebP</text>
+  <rect x="670" y="140" width="60" height="80" rx="8" fill="url(#gif)"/>
+  <text x="700" y="195" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">GIF</text>
+  <text x="130" y="240" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Photographs</text>
+  <text x="130" y="260" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">No transparency</text>
+  <text x="130" y="280" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">Small file size</text>
+  <text x="330" y="240" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Icons, Logos</text>
+  <text x="330" y="260" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">Supports transparency</text>
+  <text x="330" y="280" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">Lossless compression</text>
+  <text x="530" y="240" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Modern Web</text>
+  <text x="530" y="260" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">25% smaller than JPG</text>
+  <text x="530" y="280" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">Supports transparency</text>
+  <text x="700" y="240" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Animations</text>
+  <text x="700" y="260" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">256 colors</text>
+  <text x="700" y="280" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="11">Small animations</text>
+  <rect x="50" y="430" width="700" height="120" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Recommended Usage</text>
+  <rect x="80" y="480" width="140" height="4" rx="2" fill="#FF6B6B"/>
+  <text x="150" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">JPG for photos</text>
+  <rect x="250" y="480" width="140" height="4" rx="2" fill="#4ECDC4"/>
+  <text x="320" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">PNG for logos</text>
+  <rect x="420" y="480" width="140" height="4" rx="2" fill="#45B7D1"/>
+  <text x="490" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">WebP for everything</text>
+  <rect x="590" y="480" width="140" height="4" rx="2" fill="#F39C12"/>
+  <text x="660" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">GIF for animations</text>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a18cd1"/>
+      <stop offset="100%" style="stop-color:#fbc2eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">AI Background Removal</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Automatic one-click removal</text>
+  <rect x="50" y="100" width="700" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="80" y="130" width="640" height="250" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="255" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14">Upload your image</text>
+  <rect x="300" y="280" width="200" height="50" rx="6" fill="#4ECDC4"/>
+  <text x="400" y="310" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Remove Background</text>
+</svg>

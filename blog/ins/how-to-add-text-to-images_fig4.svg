@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#43e97b"/>
+      <stop offset="100%" style="stop-color:#38f9d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Text Placement</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Where to place your text</text>
+  <rect x="50" y="100" width="700" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="80" y="130" width="200" height="80" rx="6" fill="#FF6B6B" fill-opacity="0.3" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="180" y="175" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Top Left</text>
+  <text x="180" y="195" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Branding</text>
+  <rect x="520" y="130" width="200" height="80" rx="6" fill="#FF6B6B" fill-opacity="0.3" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="620" y="175" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Top Right</text>
+  <text x="620" y="195" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Date/stamp</text>
+  <rect x="80" y="420" width="200" height="80" rx="6" fill="#FF6B6B" fill-opacity="0.3" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="180" y="465" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Bottom Left</text>
+  <text x="180" y="485" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Captions</text>
+  <rect x="520" y="420" width="200" height="80" rx="6" fill="#FF6B6B" fill-opacity="0.3" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="620" y="465" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Bottom Right</text>
+  <text x="620" y="485" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Call to action</text>
+  <rect x="300" y="280" width="200" height="80" rx="6" fill="#4ECDC4" fill-opacity="0.3" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="400" y="325" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Center</text>
+  <text x="400" y="345" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Main message</text>
+</svg>

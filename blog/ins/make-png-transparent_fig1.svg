@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#43e97b"/>
+      <stop offset="100%" style="stop-color:#38f9d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">PNG Transparency</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Make Your Images Background-Free</text>
+  <rect x="50" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="400" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Opaque</text>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Transparent</text>
+  <rect x="100" y="200" width="250" height="180" rx="8" fill="#FF6B6B"/>
+  <circle cx="225" cy="290" r="40" fill="white"/>
+  <rect x="205" y="280" width="40" height="20" rx="3" fill="rgba(0,0,0,0.2)"/>
+  <text x="225" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Solid background</text>
+  <text x="225" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Not flexible</text>
+  <rect x="450" y="200" width="250" height="180" rx="8" fill="rgba(255,255,255,0.15)" stroke="#4ECDC4" stroke-width="3"/>
+  <rect x="450" y="200" width="250" height="180" rx="8" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="1" stroke-dasharray="8,4"/>
+  <circle cx="575" cy="290" r="40" fill="white"/>
+  <rect x="555" y="280" width="40" height="20" rx="3" fill="rgba(0,0,0,0.2)"/>
+  <text x="575" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">No background</text>
+  <text x="575" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Works anywhere</text>
+  <rect x="50" y="430" width="700" height="120" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Use Cases</text>
+  <text x="400" y="490" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Logos and icons</text>
+  <text x="400" y="510" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Stickers and overlays</text>
+  <text x="400" y="530" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Product photos on websites</text>
+</svg>

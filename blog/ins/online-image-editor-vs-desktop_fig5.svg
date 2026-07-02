@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a"/>
+      <stop offset="100%" style="stop-color:#fee140"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">When to Choose Which?</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Decision guide based on your needs</text>
+  <rect x="50" y="110" width="350" height="200" rx="12" fill="#4ECDC4" fill-opacity="0.2" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="225" y="145" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Choose Online</text>
+  <circle cx="225" cy="200" r="50" fill="rgba(255,255,255,0.1)"/>
+  <path d="M 200 200 L 215 215 L 255 175" stroke="#4ECDC4" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="225" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="13">Quick edits on any device</text>
+  <rect x="80" y="295" width="290" height="20" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="225" y="310" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">âœ?On-the-go editing</text>
+  <rect x="80" y="320" width="290" height="20" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="225" y="335" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">âœ?Simple tasks (resize, crop, compress)</text>
+  <rect x="80" y="340" width="290" height="20" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="225" y="355" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">âœ?No software installation</text>
+  <rect x="450" y="110" width="350" height="200" rx="12" fill="#FF6B6B" fill-opacity="0.2" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="625" y="145" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Choose Desktop</text>
+  <circle cx="625" cy="200" r="50" fill="rgba(255,255,255,0.1)"/>
+  <rect x="605" y="190" width="40" height="20" rx="2" fill="#FF6B6B"/>
+  <text x="625" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="13">Professional-grade editing</text>
+  <rect x="480" y="295" width="290" height="20" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="625" y="310" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">âœ?Advanced photo manipulation</text>
+  <rect x="480" y="320" width="290" height="20" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="625" y="335" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">âœ?RAW file processing</text>
+  <rect x="480" y="340" width="290" height="20" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="625" y="355" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">âœ?Offline work required</text>
+  <rect x="50" y="330" width="700" height="220" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="365" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Hybrid Workflow (Recommended)</text>
+  <rect x="80" y="385" width="220" height="140" rx="8" fill="rgba(255,255,255,0.05)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="190" y="410" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Step 1</text>
+  <text x="190" y="440" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Quick edits online</text>
+  <text x="190" y="460" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="11">Resize, crop, compress</text>
+  <rect x="310" y="440" width="180" height="40" rx="20" fill="#4ECDC4"/>
+  <text x="400" y="465" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Export</text>
+  <rect x="520" y="385" width="220" height="140" rx="8" fill="rgba(255,255,255,0.05)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="630" y="410" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Step 2</text>
+  <text x="630" y="440" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Advanced edits desktop</text>
+  <text x="630" y="460" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="11">Filters, layers, effects</text>
+</svg>

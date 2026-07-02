@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#fa709a"/>
+      <stop offset="100%" style="stop-color:#fee140"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Prevent Overexposure</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Tips for Better Photos</text>
+  <rect x="50" y="120" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="160" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Settings</text>
+  <text x="225" y="195" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Use exposure compensation</text>
+  <text x="225" y="220" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Lower ISO</text>
+  <text x="225" y="245" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Faster shutter speed</text>
+  <text x="225" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Use ND filters</text>
+  <rect x="400" y="120" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="575" y="160" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Composition</text>
+  <text x="575" y="195" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Avoid backlighting</text>
+  <text x="575" y="220" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Bracket exposures</text>
+  <text x="575" y="245" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Shoot in RAW</text>
+  <text x="575" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Review histogram</text>
+</svg>

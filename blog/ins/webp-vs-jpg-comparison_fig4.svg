@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#F39C12"/>
+      <stop offset="100%" style="stop-color:#E67E22"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">WebP Conversion Workflow</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Step-by-step conversion process</text>
+  <rect x="50" y="120" width="180" height="180" rx="12" fill="#FF6B6B" fill-opacity="0.2" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="140" y="160" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Step 1</text>
+  <rect x="70" y="185" width="140" height="80" rx="8" fill="rgba(255,255,255,0.1)"/>
+  <text x="140" y="230" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Upload JPG Image</text>
+  <text x="140" y="250" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Select your image</text>
+  <path d="M 230 210 L 300 210" stroke="#FF6B6B" stroke-width="3" marker-end="url(#arrow1)"/>
+  <rect x="320" y="120" width="180" height="180" rx="12" fill="#FFE66D" fill-opacity="0.2" stroke="#FFE66D" stroke-width="2"/>
+  <text x="410" y="160" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Step 2</text>
+  <rect x="340" y="185" width="140" height="80" rx="8" fill="rgba(255,255,255,0.1)"/>
+  <text x="410" y="230" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Select WebP Format</text>
+  <text x="410" y="250" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Choose output format</text>
+  <path d="M 500 210 L 570 210" stroke="#FFE66D" stroke-width="3" marker-end="url(#arrow2)"/>
+  <rect x="590" y="120" width="180" height="180" rx="12" fill="#4ECDC4" fill-opacity="0.2" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="680" y="160" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Step 3</text>
+  <rect x="610" y="185" width="140" height="80" rx="8" fill="#4ECDC4"/>
+  <text x="680" y="230" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Download WebP</text>
+  <text x="680" y="250" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="10">Smaller file size!</text>
+  <defs>
+    <marker id="arrow1" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#FF6B6B"/>
+    </marker>
+    <marker id="arrow2" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#FFE66D"/>
+    </marker>
+  </defs>
+  <rect x="50" y="340" width="700" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="380" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Best Practices</text>
+  <rect x="80" y="400" width="200" height="80" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="180" y="435" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Keep Original JPG</text>
+  <text x="180" y="455" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Always backup source</text>
+  <rect x="300" y="400" width="200" height="80" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="435" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Use Picture Element</text>
+  <text x="400" y="455" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Serve WebP with fallback</text>
+  <rect x="520" y="400" width="200" height="80" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="620" y="435" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Test Quality</text>
+  <text x="620" y="455" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Compare side by side</text>
+</svg>

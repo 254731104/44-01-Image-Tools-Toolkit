@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8edea"/>
+      <stop offset="100%" style="stop-color:#fed6e3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Online vs Desktop</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Which Image Editor Should You Choose?</text>
+  <rect x="50" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="400" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Online Editor</text>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Desktop Software</text>
+  <rect x="100" y="200" width="250" height="120" rx="8" fill="rgba(255,255,255,0.15)" stroke="#4ECDC4" stroke-width="3"/>
+  <rect x="130" y="220" width="60" height="40" rx="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="210" y="220" width="60" height="40" rx="4" fill="rgba(255,255,255,0.2)"/>
+  <rect x="170" y="270" width="60" height="30" rx="4" fill="#4ECDC4"/>
+  <text x="200" y="292" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Browser</text>
+  <rect x="450" y="200" width="250" height="120" rx="8" fill="rgba(255,255,255,0.15)" stroke="#FF6B6B" stroke-width="3"/>
+  <rect x="480" y="210" width="50" height="50" rx="8" fill="rgba(255,255,255,0.2)"/>
+  <rect x="540" y="210" width="50" height="50" rx="8" fill="rgba(255,255,255,0.2)"/>
+  <rect x="600" y="210" width="50" height="50" rx="8" fill="rgba(255,255,255,0.2)"/>
+  <rect x="520" y="270" width="60" height="30" rx="4" fill="#FF6B6B"/>
+  <text x="550" y="292" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Installed</text>
+  <text x="225" y="350" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">No installation</text>
+  <text x="225" y="370" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Works on any device</text>
+  <text x="225" y="390" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Internet required</text>
+  <text x="575" y="350" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Full features</text>
+  <text x="575" y="370" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Better performance</text>
+  <text x="575" y="390" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Requires download</text>
+  <rect x="50" y="430" width="700" height="120" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Recommendation</text>
+  <text x="400" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Choose Online for quick edits and cross-device access</text>
+  <text x="400" y="530" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Choose Desktop for professional work and offline use</text>
+</svg>

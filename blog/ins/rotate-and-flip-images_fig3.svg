@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#43e97b"/>
+      <stop offset="100%" style="stop-color:#38f9d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Flip Options</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Mirror images horizontally or vertically</text>
+  <rect x="50" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Flip Horizontal</text>
+  <text x="225" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">Left ↔ Right</text>
+  <rect x="80" y="190" width="290" height="120" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="155" y="250" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14">ABC</text>
+  <text x="295" y="250" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14">CBA</text>
+  <text x="225" y="270" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="10">Mirror effect</text>
+  <rect x="80" y="330" width="290" height="60" rx="6" fill="#4ECDC4"/>
+  <text x="225" y="362" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Fixing mirrored photos</text>
+  <rect x="450" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="625" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Flip Vertical</text>
+  <text x="625" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">Top ↔ Bottom</text>
+  <rect x="480" y="190" width="290" height="120" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="625" y="230" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14">ABC</text>
+  <text x="625" y="280" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" transform="rotate(180,625,280)">ABC</text>
+  <text x="625" y="310" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="10">Upside down</text>
+  <rect x="480" y="330" width="290" height="60" rx="6" fill="#4ECDC4"/>
+  <text x="625" y="362" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Creative effects</text>
+</svg>

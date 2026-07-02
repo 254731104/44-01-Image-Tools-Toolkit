@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a9e"/>
+      <stop offset="100%" style="stop-color:#fecfef"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Batch Process Images</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Save Time by Processing Multiple Images at Once</text>
+  <rect x="50" y="120" width="700" height="200" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Upload Multiple Images</text>
+  <rect x="100" y="180" width="140" height="100" rx="8" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <circle cx="170" cy="230" r="25" fill="rgba(255,255,255,0.2)"/>
+  <rect x="150" y="220" width="40" height="20" rx="3" fill="rgba(255,255,255,0.3)"/>
+  <text x="170" y="300" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Image 1</text>
+  <rect x="260" y="180" width="140" height="100" rx="8" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <circle cx="330" cy="230" r="25" fill="rgba(255,255,255,0.2)"/>
+  <rect x="310" y="220" width="40" height="20" rx="3" fill="rgba(255,255,255,0.3)"/>
+  <text x="330" y="300" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Image 2</text>
+  <rect x="420" y="180" width="140" height="100" rx="8" fill="rgba(255,255,255,0.15)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <circle cx="490" cy="230" r="25" fill="rgba(255,255,255,0.2)"/>
+  <rect x="470" y="220" width="40" height="20" rx="3" fill="rgba(255,255,255,0.3)"/>
+  <text x="490" y="300" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Image 3</text>
+  <rect x="580" y="180" width="140" height="100" rx="8" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.3)" stroke-width="2" stroke-dasharray="5,5"/>
+  <text x="650" y="230" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="32">+</text>
+  <text x="650" y="300" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Add More</text>
+  <rect x="50" y="350" width="700" height="200" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="395" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Apply Same Action to All</text>
+  <rect x="100" y="415" width="150" height="80" rx="8" fill="#4ECDC4"/>
+  <text x="175" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Compress</text>
+  <text x="175" y="480" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Reduce file size</text>
+  <rect x="280" y="415" width="150" height="80" rx="8" fill="#45B7D1"/>
+  <text x="355" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Resize</text>
+  <text x="355" y="480" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Change dimensions</text>
+  <rect x="460" y="415" width="150" height="80" rx="8" fill="#FF6B6B"/>
+  <text x="535" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="bold">Convert</text>
+  <text x="535" y="480" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Change format</text>
+  <rect x="640" y="415" width="80" height="80" rx="8" fill="#F39C12"/>
+  <text x="680" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="14" font-weight="bold">+</text>
+</svg>

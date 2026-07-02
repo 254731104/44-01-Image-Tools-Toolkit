@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#43e97b"/>
+      <stop offset="100%" style="stop-color:#38f9d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">E-commerce Image Checklist</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Ensure your product photos sell</text>
+  <rect x="50" y="100" width="350" height="200" rx="12" fill="#4ECDC4" fill-opacity="0.1" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">✓ Technical Requirements</text>
+  <text x="225" y="180" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">High resolution (300 DPI for print)</text>
+  <text x="225" y="205" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Square aspect ratio (1:1)</text>
+  <text x="225" y="230" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">White or neutral background</text>
+  <text x="225" y="255" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">File size under 10 MB</text>
+  <rect x="400" y="100" width="350" height="200" rx="12" fill="#FF6B6B" fill-opacity="0.1" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="575" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">✓ Visual Quality</text>
+  <text x="575" y="180" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Sharp focus on product</text>
+  <text x="575" y="205" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Accurate colors</text>
+  <text x="575" y="230" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Good lighting, no shadows</text>
+  <text x="575" y="255" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Multiple angles shown</text>
+  <rect x="50" y="320" width="350" height="200" rx="12" fill="#FFE66D" fill-opacity="0.1" stroke="#FFE66D" stroke-width="2"/>
+  <text x="225" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">✓ Optimization</text>
+  <text x="225" y="400" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Compressed for fast load</text>
+  <text x="225" y="425" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">WebP format where possible</text>
+  <text x="225" y="450" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Proper alt text</text>
+  <text x="225" y="475" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Responsive sizes</text>
+  <rect x="400" y="320" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="575" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">✓ Platform-Specific</text>
+  <text x="575" y="400" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Amazon: 1000px minimum</text>
+  <text x="575" y="425" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Shopify: 2048px recommended</text>
+  <text x="575" y="450" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">eBay: 800px minimum</text>
+  <text x="575" y="475" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">Walmart: 1500px minimum</text>
+</svg>

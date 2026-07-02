@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2193b0"/>
+      <stop offset="100%" style="stop-color:#6dd5ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Popular Meme Templates</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Classic and trending templates</text>
+  <rect x="50" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="160" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Distracted Boyfriend</text>
+  <rect x="70" y="165" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="160" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Three-panel format</text>
+  <text x="160" y="235" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="10">Most popular</text>
+  <rect x="290" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Change My Mind</text>
+  <rect x="310" y="165" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Single person</text>
+  <text x="400" y="235" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="10">Opinion-based</text>
+  <rect x="530" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="640" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Expanding Brain</text>
+  <rect x="550" y="165" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="640" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Multi-level</text>
+  <text x="640" y="235" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="10">Progression</text>
+  <rect x="50" y="320" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#667eea" stroke-width="2"/>
+  <text x="160" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Woman Yelling</text>
+  <rect x="70" y="385" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="160" y="435" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Two-panel format</text>
+  <text x="160" y="455" text-anchor="middle" fill="#667eea" font-family="Arial,sans-serif" font-size="10">Reaction format</text>
+  <rect x="290" y="320" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#fa709a" stroke-width="2"/>
+  <text x="400" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">This Is Fine</text>
+  <rect x="310" y="385" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="435" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Dog in fire</text>
+  <text x="400" y="455" text-anchor="middle" fill="#fa709a" font-family="Arial,sans-serif" font-size="10">Denial humor</text>
+  <rect x="530" y="320" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#fee140" stroke-width="2"/>
+  <text x="640" y="360" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Surprised Pikachu</text>
+  <rect x="550" y="385" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="640" y="435" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Single panel</text>
+  <text x="640" y="455" text-anchor="middle" fill="#fee140" font-family="Arial,sans-serif" font-size="10">Shock reaction</text>
+</svg>

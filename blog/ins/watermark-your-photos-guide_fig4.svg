@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#2193b0"/>
+      <stop offset="100%" style="stop-color:#6dd5ed"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Batch Watermarking</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Apply watermarks to multiple images at once</text>
+  <rect x="50" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="135" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Input: Select Images</text>
+  <rect x="80" y="160" width="290" height="100" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.2)" stroke-width="2" stroke-dasharray="6,4"/>
+  <text x="225" y="215" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="14">Drop files here or click to browse</text>
+  <rect x="80" y="280" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="145" y="325" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Photo 1.jpg</text>
+  <rect x="230" y="280" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="295" y="325" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Photo 2.jpg</text>
+  <rect x="80" y="380" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="145" y="425" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Photo 3.jpg</text>
+  <rect x="230" y="380" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="295" y="425" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Photo 4.jpg</text>
+  <text x="225" y="480" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="12">4 files selected</text>
+  <circle cx="400" cy="320" r="20" fill="#4ECDC4"/>
+  <path d="M 392 320 L 400 328 L 416 310" stroke="white" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="450" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="625" y="135" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Output: Watermarked Images</text>
+  <rect x="480" y="160" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="545" y="205" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="10">© Photo 1.jpg</text>
+  <rect x="630" y="160" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="695" y="205" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="10">© Photo 2.jpg</text>
+  <rect x="480" y="260" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="545" y="305" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="10">© Photo 3.jpg</text>
+  <rect x="630" y="260" width="130" height="80" rx="6" fill="rgba(255,255,255,0.1)"/>
+  <text x="695" y="305" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="10">© Photo 4.jpg</text>
+  <rect x="480" y="370" width="280" height="60" rx="8" fill="#4ECDC4"/>
+  <text x="620" y="405" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Download All</text>
+  <text x="625" y="480" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="12">Watermark applied to all 4 images</text>
+</svg>

@@ -1,0 +1,478 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crop Image Online Free — Crop Photos & Pictures to Any Size (2026)</title>
+    <meta name="description" content="Crop images online for free. Freeform or fixed ratio (1:1, 16:9, 4:3, 3:2). Drag to position, resize handles to adjust. 100% client-side processing.">
+    <link rel="canonical" href="https://image-tools-toolkit.pages.dev/crop.html">
+    <meta name="keywords" content="crop image, crop photo, free image cropper, crop online, image trim, aspect ratio crop">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://image-tools-toolkit.pages.dev/crop.html">
+    <meta property="og:title" content="Image Cropper — Free Online Crop Tool">
+    <meta property="og:description" content="Crop images online for free. Freeform or fixed ratio cropping.">
+    <meta property="og:site_name" content="Image Tools Toolkit">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://image-tools-toolkit.pages.dev/crop.html">
+    <meta name="twitter:title" content="Image Cropper — Free Online Crop Tool">
+    <meta name="twitter:description" content="Crop images online for free.">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QMYH6CFRKN"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QMYH6CFRKN');
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = {
+    darkMode: 'class',
+    theme: {
+        extend: {
+            colors: {
+                primary: '#3b82f6',
+                secondary: '#10b981',
+                dark: '#0f172a'
+            }
+        }
+    }
+}</script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        body { font-family: system-ui, sans-serif; }
+        .drop-zone { border: 2px dashed #cbd5e1; transition: all 0.3s; }
+        .drop-zone.dragover { border-color: #3b82f6; background: #eff6ff; }
+        .dark .drop-zone { border-color: #475569; }
+        .dark .drop-zone.dragover { background: #1e293b; }
+        .crop-container { position: relative; display: inline-block; max-width: 100%; overflow: hidden; }
+        #canvasArea { max-width: 100%; }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-dark text-gray-900 dark:text-white min-h-screen">
+    <header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="./index.html" class="text-2xl font-bold text-primary flex items-center gap-2">
+            <i data-lucide="image" class="w-7 h-7"></i>
+            Image Tools Toolkit
+        </a>
+        <div class="hidden md:flex items-center gap-4">
+            <a href="./compress.html" class="hover:text-primary transition">Compress</a>
+            <a href="./resize.html" class="hover:text-primary transition">Resize</a>
+            <a href="./crop.html" class="hover:text-primary transition">Crop</a>
+            <a href="./convert.html" class="hover:text-primary transition">Convert</a>
+            <a href="./rotate.html" class="hover:text-primary transition">Rotate</a>
+            <a href="./watermark.html" class="hover:text-primary transition">Watermark</a>
+            <a href="./effects.html" class="hover:text-primary transition">Effects</a>
+            <a href="./meme.html" class="hover:text-primary transition">Meme</a>
+            <a href="./blog/index.html" class="hover:text-primary transition">Blog</a>
+            <button id="darkModeToggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+        </div>
+        <div class="md:hidden flex items-center gap-2">
+            <button id="darkModeToggleMobile" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+            <button id="mobileMenuBtn" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Open menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden pb-4 px-4 space-y-2 border-t border-gray-200 dark:border-gray-700">
+        <a href="./compress.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Compress Image</a>
+        <a href="./resize.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Resize Image</a>
+        <a href="./crop.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Crop Image</a>
+        <a href="./convert.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Convert Format</a>
+        <a href="./rotate.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Rotate &amp; Flip</a>
+        <a href="./watermark.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Add Watermark</a>
+        <a href="./effects.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Image Effects</a>
+        <a href="./meme.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Meme Generator</a>
+        <a href="./blog/index.html" class="block px-4 py-2 text-primary font-medium hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Blog</a>
+    </div>
+</header>
+    <section class="bg-gray-100 dark:bg-gray-800 py-2">
+        <div class="container mx-auto px-4">
+            <nav class="text-sm flex items-center gap-2">
+                <a href="./index.html" class="text-primary hover:underline">Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-500">Crop</span>
+            </nav>
+        </div>
+    </section>
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <h1 class="text-3xl font-bold mb-2">Image Cropper</h1>
+        <p class="text-gray-600 dark:text-gray-300 mb-8">Crop images to any size or fixed aspect ratios. Drag to position, resize handles to adjust.</p>
+        <div id="dropZone" class="drop-zone rounded-lg p-12 text-center cursor-pointer mb-8">
+            <i data-lucide="scissors" class="w-16 h-16 mx-auto text-gray-400 mb-4"></i>
+            <p class="text-lg font-medium">Drop image here or click to select</p>
+            <input type="file" id="fileInput" accept="image/*" class="hidden">
+        </div>
+        <div id="cropControls" class="bg-white dark:bg-gray-800 rounded-lg shadow p-6 mb-8">
+            <div class="mb-4">
+                <label class="block font-medium mb-2">Aspect Ratio</label>
+                <div class="flex flex-wrap gap-2">
+                    <button onclick="setRatio(null)" class="px-3 py-1 bg-primary text-white rounded">Free</button>
+                    <button onclick="setRatio(1)" class="px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded hover:bg-primary hover:text-white">1:1</button>
+                    <button onclick="setRatio(16/9)" class="px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded hover:bg-primary hover:text-white">16:9</button>
+                    <button onclick="setRatio(4/3)" class="px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded hover:bg-primary hover:text-white">4:3</button>
+                    <button onclick="setRatio(3/2)" class="px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded hover:bg-primary hover:text-white">3:2</button>
+                </div>
+                <p class="text-xs text-gray-500 mt-2">💡 Tip: Drag the corners or edges of the crop area to resize. Hold shift to maintain aspect ratio.</p>
+            </div>
+            <div class="bg-gray-200 dark:bg-gray-700 rounded-lg h-64 flex items-center justify-center text-gray-500 mb-4 relative" id="canvasContainer">
+                <div id="canvasPlaceholder">Upload an image to start cropping</div>
+                <canvas id="imageCanvas" class="w-full hidden"></canvas>
+            </div>
+            <div class="flex gap-4">
+                <button id="cropBtn" class="flex-1 bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed border-2 border-transparent" disabled>Crop</button>
+                <button id="resetBtn" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed" disabled>Reset</button>
+                <a id="downloadBtn" class="flex-1 bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg text-center transition cursor-not-allowed border-2 border-transparent" disabled>Download</a>
+            </div>
+        </div>
+        <div id="previewSection" class="mb-8">
+            <h2 class="text-xl font-semibold mb-4">Result</h2>
+            <img id="croppedPreview" class="rounded-lg w-full max-w-md hidden" alt="Cropped">
+            <div id="previewPlaceholder" class="bg-gray-200 dark:bg-gray-700 rounded-lg h-48 flex items-center justify-center text-gray-500">
+                Cropped image will appear here
+            </div>
+        </div>
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">FAQ</h2>
+            <details class="mb-4 border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">How do I crop an image?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">Upload your image, select an aspect ratio (or freeform), drag the crop area to position it, drag corners/edges to resize, then click Crop.</p>
+            </details>
+            <details class="border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">What aspect ratios are supported?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">Freeform, 1:1 (square), 16:9 (widescreen), 4:3 (standard), and 3:2 (photo).</p>
+            </details>
+        </section>
+        <!-- Related Tools -->
+        <section class="mb-8 bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+            <h3 class="font-semibold mb-4">Related Tools</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <a href="./resize.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="arrow-expand" class="w-5 h-5 mx-auto mb-1"></i> Resize Image
+                </a>
+                <a href="./rotate.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="rotate-cw" class="w-5 h-5 mx-auto mb-1"></i> Rotate Image
+                </a>
+                <a href="./effects.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="sparkles" class="w-5 h-5 mx-auto mb-1"></i> Image Effects
+                </a>
+                <a href="./meme.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="smile" class="w-5 h-5 mx-auto mb-1"></i> Meme Generator
+                </a>
+            </div>
+        </section>
+
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4777085562103932" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </main>
+    <footer class="bg-white dark:bg-gray-800 border-t py-8 text-center text-sm text-gray-500">
+        <div class="container mx-auto px-4">
+            <p class="mb-4">&copy; 2026 Image Tools Toolkit</p>
+            <div class="flex justify-center gap-4">
+                <a href="./about.html" class="hover:text-primary">About</a>
+                <a href="./contact.html" class="hover:text-primary">Contact</a>
+                <a href="./privacy.html" class="hover:text-primary">Privacy</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const toggleBtn = document.getElementById('darkModeToggle');
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+        function toggleDarkMode() {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        }
+        if (toggleBtn) toggleBtn.addEventListener('click', toggleDarkMode);
+        const darkModeToggleMobile = document.getElementById('darkModeToggleMobile');
+        if (darkModeToggleMobile) darkModeToggleMobile.addEventListener('click', toggleDarkMode);
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const canvasContainer = document.getElementById('canvasContainer');
+        const canvas = document.getElementById('imageCanvas');
+        const canvasPlaceholder = document.getElementById('canvasPlaceholder');
+        const ctx = canvas.getContext('2d');
+        const cropBtn = document.getElementById('cropBtn');
+        const downloadBtn = document.getElementById('downloadBtn');
+        const resetBtn = document.getElementById('resetBtn');
+
+        let originalFile = null;
+        let operationHistory = [];
+        let img = new Image();
+        let scale = 1;
+        let isDragging = false;
+        let isResizing = false;
+        let resizeHandle = '';
+        let startX, startY;
+        let cropX = 0, cropY = 0;
+        let cropW, cropH;
+        let aspectRatio = null;
+
+        dropZone.addEventListener('click', () => fileInput.click());
+        dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('dragover'); });
+        dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+        dropZone.addEventListener('drop', (e) => { e.preventDefault(); dropZone.classList.remove('dragover'); if (e.dataTransfer.files.length) handleFile(e.dataTransfer.files[0]); });
+        fileInput.addEventListener('change', (e) => { if (e.target.files.length) handleFile(e.target.files[0]); });
+
+        function handleFile(file) {
+            originalFile = file;
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                img.onload = () => {
+                    resizeCanvas();
+                    drawImage();
+                    canvasPlaceholder.classList.add('hidden');
+                    canvas.classList.remove('hidden');
+                    operationHistory = [{ x: cropX, y: cropY, w: cropW, h: cropH }];
+                    cropBtn.disabled = false;
+                    cropBtn.className = 'flex-1 bg-primary hover:bg-blue-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer border-2 border-transparent hover:border-blue-700';
+                    updateResetBtn();
+                };
+                img.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+
+        function resizeCanvas() {
+            const maxWidth = canvasContainer.clientWidth;
+            const maxHeight = canvasContainer.clientHeight;
+            const imgRatio = img.width / img.height;
+            const containerRatio = maxWidth / maxHeight;
+            
+            if (imgRatio > containerRatio) {
+                scale = maxWidth / img.width;
+                canvas.width = maxWidth;
+                canvas.height = img.height * scale;
+            } else {
+                scale = maxHeight / img.height;
+                canvas.height = maxHeight;
+                canvas.width = img.width * scale;
+            }
+            
+            cropW = canvas.width * 0.7;
+            cropH = aspectRatio ? cropW / aspectRatio : canvas.height * 0.7;
+            cropX = (canvas.width - cropW) / 2;
+            cropY = (canvas.height - cropH) / 2;
+        }
+
+        function drawImage() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            ctx.drawImage(img, (canvas.width - img.width * scale) / 2, (canvas.height - img.height * scale) / 2, img.width * scale, img.height * scale);
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.5)';
+            ctx.fillRect(0, 0, canvas.width, cropY);
+            ctx.fillRect(0, cropY + cropH, canvas.width, canvas.height - cropY - cropH);
+            ctx.fillRect(0, cropY, cropX, cropH);
+            ctx.fillRect(cropX + cropW, cropY, canvas.width - cropX - cropW, cropH);
+            ctx.strokeStyle = '#3b82f6';
+            ctx.lineWidth = 2;
+            ctx.strokeRect(cropX, cropY, cropW, cropH);
+            drawResizeHandles();
+        }
+
+        function drawResizeHandles() {
+            const handleSize = 8;
+            ctx.fillStyle = '#3b82f6';
+            ctx.strokeStyle = '#ffffff';
+            ctx.lineWidth = 2;
+            
+            ctx.beginPath(); ctx.arc(cropX, cropY, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.arc(cropX + cropW / 2, cropY, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.arc(cropX + cropW, cropY, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.arc(cropX, cropY + cropH / 2, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.arc(cropX + cropW, cropY + cropH / 2, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.arc(cropX, cropY + cropH, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.arc(cropX + cropW / 2, cropY + cropH, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+            ctx.beginPath(); ctx.arc(cropX + cropW, cropY + cropH, handleSize, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+        }
+
+        function setRatio(r) {
+            aspectRatio = r;
+            updateRatioButtons(r);
+            if (r) {
+                cropH = cropW / r;
+                if (cropH > canvas.height * 0.9) {
+                    cropH = canvas.height * 0.9;
+                    cropW = cropH * r;
+                }
+            }
+            cropY = Math.max(0, Math.min(cropY, canvas.height - cropH));
+            cropX = Math.max(0, Math.min(cropX, canvas.width - cropW));
+            drawImage();
+        }
+
+        function updateRatioButtons(r) {
+            document.querySelectorAll('button[onclick^="setRatio"]').forEach(btn => {
+                btn.className = 'px-3 py-1 bg-gray-200 dark:bg-gray-700 rounded hover:bg-primary hover:text-white';
+            });
+            if (r === null) document.querySelector('button[onclick="setRatio(null)"]').className = 'px-3 py-1 bg-primary text-white rounded';
+            else if (r === 1) document.querySelector('button[onclick="setRatio(1)"]').className = 'px-3 py-1 bg-primary text-white rounded';
+            else if (r === 16/9) document.querySelector('button[onclick="setRatio(16/9)"]').className = 'px-3 py-1 bg-primary text-white rounded';
+            else if (r === 4/3) document.querySelector('button[onclick="setRatio(4/3)"]').className = 'px-3 py-1 bg-primary text-white rounded';
+            else if (r === 3/2) document.querySelector('button[onclick="setRatio(3/2)"]').className = 'px-3 py-1 bg-primary text-white rounded';
+        }
+
+        canvas.addEventListener('mousedown', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const handleSize = 10;
+            const nearNW = x < cropX + handleSize && y < cropY + handleSize;
+            const nearN = x > cropX + handleSize && x < cropX + cropW - handleSize && y < cropY + handleSize;
+            const nearNE = x > cropX + cropW - handleSize && y < cropY + handleSize;
+            const nearW = x < cropX + handleSize && y > cropY + handleSize && y < cropY + cropH - handleSize;
+            const nearE = x > cropX + cropW - handleSize && y > cropY + handleSize && y < cropY + cropH - handleSize;
+            const nearSW = x < cropX + handleSize && y > cropY + cropH - handleSize;
+            const nearS = x > cropX + handleSize && x < cropX + cropW - handleSize && y > cropY + cropH - handleSize;
+            const nearSE = x > cropX + cropW - handleSize && y > cropY + cropH - handleSize;
+
+            if (nearNW) { isResizing = true; resizeHandle = 'nw'; }
+            else if (nearN) { isResizing = true; resizeHandle = 'n'; }
+            else if (nearNE) { isResizing = true; resizeHandle = 'ne'; }
+            else if (nearW) { isResizing = true; resizeHandle = 'w'; }
+            else if (nearE) { isResizing = true; resizeHandle = 'e'; }
+            else if (nearSW) { isResizing = true; resizeHandle = 'sw'; }
+            else if (nearS) { isResizing = true; resizeHandle = 's'; }
+            else if (nearSE) { isResizing = true; resizeHandle = 'se'; }
+            else if (x >= cropX && x <= cropX + cropW && y >= cropY && y <= cropY + cropH) {
+                isDragging = true;
+            }
+
+            if (isDragging || isResizing) {
+                startX = e.clientX - rect.left;
+                startY = e.clientY - rect.top;
+            }
+        });
+
+        canvas.addEventListener('mousemove', (e) => {
+            const rect = canvas.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+
+            if (isDragging) {
+                cropX = Math.max(0, Math.min(cropX + (x - startX), canvas.width - cropW));
+                cropY = Math.max(0, Math.min(cropY + (y - startY), canvas.height - cropH));
+                startX = x;
+                startY = y;
+                drawImage();
+            } else if (isResizing) {
+                const minSize = 20;
+                const dx = x - startX;
+                const dy = y - startY;
+
+                if (resizeHandle.includes('n')) {
+                    const newH = cropH - dy;
+                    if (newH >= minSize && (cropY + dy) >= 0) {
+                        cropH = newH;
+                        cropY += dy;
+                    }
+                }
+                if (resizeHandle.includes('s')) {
+                    cropH = Math.max(minSize, cropH + dy);
+                }
+                if (resizeHandle.includes('w')) {
+                    const newW = cropW - dx;
+                    if (newW >= minSize && (cropX + dx) >= 0) {
+                        cropW = newW;
+                        cropX += dx;
+                    }
+                }
+                if (resizeHandle.includes('e')) {
+                    cropW = Math.max(minSize, cropW + dx);
+                }
+
+                if (aspectRatio) {
+                    if (resizeHandle.includes('n') || resizeHandle.includes('s')) {
+                        cropW = cropH * aspectRatio;
+                    } else {
+                        cropH = cropW / aspectRatio;
+                    }
+                    cropX = Math.max(0, Math.min(cropX, canvas.width - cropW));
+                    cropY = Math.max(0, Math.min(cropY, canvas.height - cropH));
+                }
+
+                startX = x;
+                startY = y;
+                drawImage();
+            }
+        });
+
+        canvas.addEventListener('mouseup', () => { isDragging = false; isResizing = false; });
+        canvas.addEventListener('mouseleave', () => { isDragging = false; isResizing = false; });
+
+        cropBtn.addEventListener('click', () => {
+            if (!originalFile) return alert('Upload an image first.');
+            operationHistory.push({ x: cropX, y: cropY, w: cropW, h: cropH });
+            const realX = cropX / scale;
+            const realY = cropY / scale;
+            const realW = cropW / scale;
+            const realH = cropH / scale;
+            const croppedCanvas = document.createElement('canvas');
+            croppedCanvas.width = realW;
+            croppedCanvas.height = realH;
+            croppedCanvas.getContext('2d').drawImage(img, realX, realY, realW, realH, 0, 0, realW, realH);
+            croppedCanvas.toBlob((blob) => {
+                downloadBtn.href = URL.createObjectURL(blob);
+                downloadBtn.download = 'cropped_' + originalFile.name;
+                downloadBtn.disabled = false;
+                downloadBtn.className = 'flex-1 bg-secondary hover:bg-green-600 text-white font-semibold py-3 rounded-lg text-center transition cursor-pointer border-2 border-transparent hover:border-green-700';
+                document.getElementById('croppedPreview').src = URL.createObjectURL(blob);
+                document.getElementById('croppedPreview').classList.remove('hidden');
+                document.getElementById('previewPlaceholder').classList.add('hidden');
+                updateResetBtn();
+            }, originalFile.type);
+        });
+
+        resetBtn.addEventListener('click', () => {
+            if (operationHistory.length <= 1) return;
+            operationHistory.pop();
+            const lastState = operationHistory[operationHistory.length - 1];
+            cropX = lastState.x;
+            cropY = lastState.y;
+            cropW = lastState.w;
+            cropH = lastState.h;
+            drawImage();
+            downloadBtn.disabled = true;
+            downloadBtn.className = 'flex-1 bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg text-center transition cursor-not-allowed border-2 border-transparent';
+            document.getElementById('croppedPreview').classList.add('hidden');
+            document.getElementById('previewPlaceholder').classList.remove('hidden');
+            updateResetBtn();
+        });
+
+        function updateResetBtn() {
+            if (operationHistory.length > 1) {
+                resetBtn.disabled = false;
+                resetBtn.className = 'flex-1 bg-gray-500 hover:bg-gray-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer';
+            } else {
+                resetBtn.disabled = true;
+                resetBtn.className = 'flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed';
+            }
+        }
+
+        window.addEventListener('resize', () => { if (img.src) { resizeCanvas(); drawImage(); } });
+        lucide.createIcons();
+    </script>
+</body>
+</html>

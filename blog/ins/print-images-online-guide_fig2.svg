@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">DPI Resolution</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Pixels per inch for quality prints</text>
+  <rect x="50" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="160" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">72 DPI</text>
+  <text x="160" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">Screen resolution</text>
+  <text x="160" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Web use only</text>
+  <rect x="290" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">150 DPI</text>
+  <text x="400" y="165" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="12">Low quality</text>
+  <text x="400" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Draft prints</text>
+  <rect x="530" y="100" width="220" height="200" rx="12" fill="#4ECDC4" fill-opacity="0.2" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="640" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">300 DPI</text>
+  <text x="640" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">High quality</text>
+  <text x="640" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Professional prints</text>
+</svg>

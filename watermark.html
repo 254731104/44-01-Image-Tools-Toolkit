@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Watermark to Photos Online Free — Text & Logo Watermark Maker</title>
+    <meta name="description" content="Protect your photos with free online watermarks. Add text or logo watermarks with adjustable opacity, position, and size. 100% client-side processing.">
+    <link rel="canonical" href="https://image-tools-toolkit.pages.dev/watermark.html">
+    <meta name="keywords" content="add watermark, image watermark, photo watermark, copyright watermark, protect photos, watermark text">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://image-tools-toolkit.pages.dev/watermark.html">
+    <meta property="og:title" content="Add Watermark to Images — Free Online Tool">
+    <meta property="og:description" content="Protect your photos with text watermarks. Customizable font, size, opacity.">
+    <meta property="og:site_name" content="Image Tools Toolkit">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://image-tools-toolkit.pages.dev/watermark.html">
+    <meta name="twitter:title" content="Add Watermark to Images — Free Online Tool">
+    <meta name="twitter:description" content="Protect your photos with text watermarks.">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QMYH6CFRKN"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QMYH6CFRKN');
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = {
+    darkMode: 'class',
+    theme: {
+        extend: {
+            colors: {
+                primary: '#3b82f6',
+                secondary: '#10b981',
+                dark: '#0f172a'
+            }
+        }
+    }
+}</script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        body { font-family: system-ui, sans-serif; }
+        .drop-zone { border: 2px dashed #cbd5e1; transition: all 0.3s; }
+        .drop-zone.dragover { border-color: #3b82f6; background: #eff6ff; }
+        .dark .drop-zone { border-color: #475569; }
+        .dark .drop-zone.dragover { background: #1e293b; }
+        #previewCanvas { cursor: move; }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-dark text-gray-900 dark:text-white min-h-screen">
+    <header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="./index.html" class="text-2xl font-bold text-primary flex items-center gap-2">
+            <i data-lucide="image" class="w-7 h-7"></i>
+            Image Tools Toolkit
+        </a>
+        <div class="hidden md:flex items-center gap-4">
+            <a href="./compress.html" class="hover:text-primary transition">Compress</a>
+            <a href="./resize.html" class="hover:text-primary transition">Resize</a>
+            <a href="./crop.html" class="hover:text-primary transition">Crop</a>
+            <a href="./convert.html" class="hover:text-primary transition">Convert</a>
+            <a href="./rotate.html" class="hover:text-primary transition">Rotate</a>
+            <a href="./watermark.html" class="hover:text-primary transition">Watermark</a>
+            <a href="./effects.html" class="hover:text-primary transition">Effects</a>
+            <a href="./meme.html" class="hover:text-primary transition">Meme</a>
+            <a href="./blog/index.html" class="hover:text-primary transition">Blog</a>
+            <button id="darkModeToggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+        </div>
+        <div class="md:hidden flex items-center gap-2">
+            <button id="darkModeToggleMobile" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+            <button id="mobileMenuBtn" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Open menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden pb-4 px-4 space-y-2 border-t border-gray-200 dark:border-gray-700">
+        <a href="./compress.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Compress Image</a>
+        <a href="./resize.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Resize Image</a>
+        <a href="./crop.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Crop Image</a>
+        <a href="./convert.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Convert Format</a>
+        <a href="./rotate.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Rotate &amp; Flip</a>
+        <a href="./watermark.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Add Watermark</a>
+        <a href="./effects.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Image Effects</a>
+        <a href="./meme.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Meme Generator</a>
+        <a href="./blog/index.html" class="block px-4 py-2 text-primary font-medium hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Blog</a>
+    </div>
+</header>
+    <section class="bg-gray-100 dark:bg-gray-800 py-2">
+        <div class="container mx-auto px-4">
+            <nav class="text-sm flex items-center gap-2">
+                <a href="./index.html" class="text-primary hover:underline">Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-500">Watermark</span>
+            </nav>
+        </div>
+    </section>
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <h1 class="text-3xl font-bold mb-2">Add Watermark to Images</h1>
+        <p class="text-gray-600 dark:text-gray-300 mb-8">Protect your photos with text or logo watermarks. Full control over font, size, position, and opacity.</p>
+        
+        <div id="dropZone" class="drop-zone rounded-lg p-12 text-center cursor-pointer mb-8">
+            <i data-lucide="image" class="w-16 h-16 mx-auto text-gray-400 mb-4"></i>
+            <p class="text-lg font-medium">Drop image here or click to select</p>
+            <input type="file" id="fileInput" accept="image/*" class="hidden">
+        </div>
+        
+        <div id="controls" class="bg-white dark:bg-gray-800 rounded-lg shadow p-6 mb-8">
+            <div class="mb-4">
+                <label class="block font-medium mb-2">Watermark Text</label>
+                <input type="text" id="watermarkText" value="© MyPhoto" placeholder="Enter watermark text" class="w-full border rounded px-3 py-2 dark:bg-gray-700 dark:border-gray-600">
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div>
+                    <label class="block font-medium mb-2">Font Size: <span id="fontSizeVal">48</span>px</label>
+                    <input type="range" id="fontSize" min="12" max="200" value="48" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-2">Opacity: <span id="opacityVal">50</span>%</label>
+                    <input type="range" id="opacity" min="5" max="100" value="50" class="w-full">
+                </div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-2 mb-4">
+                <button onclick="setPosition('tl')" class="py-2 px-3 bg-gray-100 dark:bg-gray-700 rounded text-sm hover:bg-gray-200 dark:hover:bg-gray-600">Top-Left</button>
+                <button onclick="setPosition('tr')" class="py-2 px-3 bg-gray-100 dark:bg-gray-700 rounded text-sm hover:bg-gray-200 dark:hover:bg-gray-600">Top-Right</button>
+                <button onclick="setPosition('bl')" class="py-2 px-3 bg-gray-100 dark:bg-gray-700 rounded text-sm hover:bg-gray-200 dark:hover:bg-gray-600">Bottom-Left</button>
+                <button onclick="setPosition('br')" class="py-2 px-3 bg-primary text-white rounded text-sm hover:bg-blue-600">Bottom-Right</button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div>
+                    <label class="block font-medium mb-2">X Position: <span id="posXVal">90</span>%</label>
+                    <input type="range" id="posX" min="0" max="100" value="90" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-2">Y Position: <span id="posYVal">90</span>%</label>
+                    <input type="range" id="posY" min="0" max="100" value="90" class="w-full">
+                </div>
+            </div>
+            <p class="text-xs text-gray-500 mb-4">💡 Tip: Drag the watermark on the preview to adjust position manually.</p>
+            <div class="bg-gray-200 dark:bg-gray-700 rounded-lg h-64 flex items-center justify-center text-gray-500 mb-4 relative" id="previewContainer">
+                <div id="previewPlaceholder">Upload an image to preview watermark</div>
+                <canvas id="previewCanvas" class="w-full hidden"></canvas>
+            </div>
+            <div class="flex gap-4">
+                <button id="applyBtn" class="flex-1 bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed border-2 border-transparent" disabled>Apply Watermark</button>
+                <button id="resetBtn" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed" disabled>Reset</button>
+            </div>
+            <a id="downloadBtn" class="block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg mt-4 transition cursor-not-allowed border-2 border-transparent" disabled>Download Watermarked Image</a>
+        </div>
+        
+        <div id="resultSection" class="mb-8">
+            <h2 class="text-xl font-semibold mb-4">Result</h2>
+            <img id="resultImg" class="rounded-lg w-full max-w-md hidden" alt="Result">
+            <div id="resultPlaceholder" class="bg-gray-200 dark:bg-gray-700 rounded-lg h-48 flex items-center justify-center text-gray-500">
+                Watermarked image will appear here
+            </div>
+        </div>
+        
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">How to Add a Watermark</h2>
+            <p class="text-gray-700 dark:text-gray-300 mb-4">Watermarks protect your intellectual property and prevent unauthorized use of your photos. Here's how to add one in seconds:</p>
+            <ol class="list-decimal pl-6 space-y-2 text-gray-700 dark:text-gray-300">
+                <li>Upload your image</li>
+                <li>Enter your watermark text (e.g., copyright symbol + your name)</li>
+                <li>Adjust font size and opacity</li>
+                <li>Choose the position or drag the watermark manually</li>
+                <li>Click "Apply" and download</li>
+            </ol>
+        </section>
+        
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">FAQ</h2>
+            <details class="mb-3 border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">What's the best watermark text?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">© YourName or @YourHandle are popular choices. Keep it concise and legible.</p>
+            </details>
+            <details class="border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">Does watermarking reduce image quality?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">No, adding a watermark doesn't degrade the original image quality. However, saving as JPEG introduces compression. Use PNG to preserve quality.</p>
+            </details>
+        </section>
+        
+        <!-- Related Tools -->
+        <section class="mb-8 bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+            <h3 class="font-semibold mb-4">Related Tools</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <a href="./compress.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="compress" class="w-5 h-5 mx-auto mb-1"></i> Compress Image
+                </a>
+                <a href="./resize.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="arrow-expand" class="w-5 h-5 mx-auto mb-1"></i> Resize Image
+                </a>
+                <a href="./effects.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="sparkles" class="w-5 h-5 mx-auto mb-1"></i> Image Effects
+                </a>
+                <a href="./convert.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="refresh-cw" class="w-5 h-5 mx-auto mb-1"></i> Convert Format
+                </a>
+            </div>
+        </section>
+
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4777085562103932" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </main>
+    
+    <footer class="bg-white dark:bg-gray-800 border-t py-8 text-center text-sm text-gray-500 mt-16">
+        <div class="container mx-auto px-4">
+            <p class="mb-4">&copy; 2026 Image Tools Toolkit</p>
+            <div class="flex justify-center gap-4">
+                <a href="./about.html" class="hover:text-primary">About</a>
+                <a href="./contact.html" class="hover:text-primary">Contact</a>
+                <a href="./privacy.html" class="hover:text-primary">Privacy</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const toggleBtn = document.getElementById('darkModeToggle');
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+        function toggleDarkMode() {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        }
+        if (toggleBtn) toggleBtn.addEventListener('click', toggleDarkMode);
+        const darkModeToggleMobile = document.getElementById('darkModeToggleMobile');
+        if (darkModeToggleMobile) darkModeToggleMobile.addEventListener('click', toggleDarkMode);
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+        
+        document.getElementById('fontSize').addEventListener('input', () => { document.getElementById('fontSizeVal').textContent = document.getElementById('fontSize').value; updatePreview(); });
+        document.getElementById('opacity').addEventListener('input', () => { document.getElementById('opacityVal').textContent = document.getElementById('opacity').value; updatePreview(); });
+        document.getElementById('posX').addEventListener('input', () => { document.getElementById('posXVal').textContent = document.getElementById('posX').value; updatePreview(); });
+        document.getElementById('posY').addEventListener('input', () => { document.getElementById('posYVal').textContent = document.getElementById('posY').value; updatePreview(); });
+        document.getElementById('watermarkText').addEventListener('input', () => updatePreview());
+        
+        let posX = 90, posY = 90;
+        function setPosition(p) {
+            document.querySelectorAll('button[onclick^="setPosition"]').forEach(b => { b.className = 'py-2 px-3 bg-gray-100 dark:bg-gray-700 rounded text-sm hover:bg-gray-200 dark:hover:bg-gray-600'; });
+            event.target.className = 'py-2 px-3 bg-primary text-white rounded text-sm hover:bg-blue-600';
+            
+            if (p === 'tl') { posX = 5; posY = 5; }
+            else if (p === 'tr') { posX = 95; posY = 5; }
+            else if (p === 'bl') { posX = 5; posY = 95; }
+            else if (p === 'br') { posX = 95; posY = 95; }
+            
+            document.getElementById('posX').value = posX;
+            document.getElementById('posY').value = posY;
+            document.getElementById('posXVal').textContent = posX;
+            document.getElementById('posYVal').textContent = posY;
+            updatePreview();
+        }
+        
+        let baseImage = null;
+        let previewCanvas = null;
+        let previewCtx = null;
+        let isDraggingWatermark = false;
+        let dragOffsetX = 0, dragOffsetY = 0;
+        
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const controls = document.getElementById('controls');
+        const previewContainer = document.getElementById('previewContainer');
+        const previewPlaceholder = document.getElementById('previewPlaceholder');
+        const applyBtn = document.getElementById('applyBtn');
+        const downloadBtn = document.getElementById('downloadBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const resultImg = document.getElementById('resultImg');
+        const resultPlaceholder = document.getElementById('resultPlaceholder');
+        let operationHistory = [];
+        
+        previewCanvas = document.getElementById('previewCanvas');
+        previewCtx = previewCanvas.getContext('2d');
+        
+        dropZone.addEventListener('click', () => fileInput.click());
+        dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('dragover'); });
+        dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+        dropZone.addEventListener('drop', (e) => { e.preventDefault(); dropZone.classList.remove('dragover'); if (e.dataTransfer.files.length) loadImage(e.dataTransfer.files[0]); });
+        fileInput.addEventListener('change', (e) => { if (e.target.files.length) loadImage(e.target.files[0]); });
+        
+        function loadImage(file) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                baseImage = new Image();
+                baseImage.onload = () => {
+                    operationHistory = [{ 
+                        text: document.getElementById('watermarkText').value, 
+                        fontSize: parseInt(document.getElementById('fontSize').value), 
+                        opacity: parseInt(document.getElementById('opacity').value), 
+                        posX: parseInt(document.getElementById('posX').value), 
+                        posY: parseInt(document.getElementById('posY').value) 
+                    }];
+                    applyBtn.disabled = false;
+                    applyBtn.className = 'flex-1 bg-primary hover:bg-blue-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer border-2 border-transparent hover:border-blue-700';
+                    resizePreviewCanvas();
+                    updatePreview();
+                    updateResetBtn();
+                };
+                baseImage.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+        
+        function resizePreviewCanvas() {
+            const maxWidth = previewContainer.clientWidth;
+            const maxHeight = previewContainer.clientHeight;
+            const imgRatio = baseImage.width / baseImage.height;
+            const containerRatio = maxWidth / maxHeight;
+            
+            if (imgRatio > containerRatio) {
+                previewCanvas.width = maxWidth;
+                previewCanvas.height = maxWidth / imgRatio;
+            } else {
+                previewCanvas.height = maxHeight;
+                previewCanvas.width = maxHeight * imgRatio;
+            }
+            
+            previewCanvas.classList.remove('hidden');
+            previewPlaceholder.classList.add('hidden');
+        }
+        
+        function updatePreview() {
+            if (!baseImage) return;
+            
+            const fontSize = parseInt(document.getElementById('fontSize').value);
+            const opacity = parseInt(document.getElementById('opacity').value) / 100;
+            const text = document.getElementById('watermarkText').value || '© MyPhoto';
+            posX = parseInt(document.getElementById('posX').value);
+            posY = parseInt(document.getElementById('posY').value);
+            
+            previewCtx.clearRect(0, 0, previewCanvas.width, previewCanvas.height);
+            previewCtx.drawImage(baseImage, 0, 0, previewCanvas.width, previewCanvas.height);
+            
+            previewCtx.font = fontSize + 'px Arial';
+            previewCtx.globalAlpha = opacity;
+            previewCtx.fillStyle = 'white';
+            previewCtx.strokeStyle = 'black';
+            previewCtx.lineWidth = 2;
+            
+            const textWidth = previewCtx.measureText(text).width;
+            const padding = 20;
+            
+            let x = (previewCanvas.width * posX) / 100;
+            let y = (previewCanvas.height * posY) / 100;
+            
+            if (posX > 50) x -= textWidth + padding;
+            else x += padding;
+            
+            if (posY > 50) y -= padding;
+            else y += fontSize + padding;
+            
+            previewCtx.strokeText(text, x, y);
+            previewCtx.fillText(text, x, y);
+            previewCtx.globalAlpha = 1;
+        }
+        
+        previewCanvas.addEventListener('mousedown', (e) => {
+            const rect = previewCanvas.getBoundingClientRect();
+            const x = e.clientX - rect.left;
+            const y = e.clientY - rect.top;
+            
+            const fontSize = parseInt(document.getElementById('fontSize').value);
+            const text = document.getElementById('watermarkText').value || '© MyPhoto';
+            previewCtx.font = fontSize + 'px Arial';
+            const textWidth = previewCtx.measureText(text).width;
+            
+            let textX = (previewCanvas.width * posX) / 100;
+            let textY = (previewCanvas.height * posY) / 100;
+            
+            if (posX > 50) textX -= textWidth + 20;
+            else textX += 20;
+            
+            if (posY > 50) textY -= 20;
+            else textY += fontSize + 20;
+            
+            if (x >= textX - 10 && x <= textX + textWidth + 10 && y >= textY - fontSize - 10 && y <= textY + 10) {
+                isDraggingWatermark = true;
+                dragOffsetX = x - textX;
+                dragOffsetY = y - textY;
+            }
+        });
+        
+        previewCanvas.addEventListener('mousemove', (e) => {
+            if (!isDraggingWatermark) return;
+            
+            const rect = previewCanvas.getBoundingClientRect();
+            let x = e.clientX - rect.left - dragOffsetX;
+            let y = e.clientY - rect.top - dragOffsetY;
+            
+            const fontSize = parseInt(document.getElementById('fontSize').value);
+            const text = document.getElementById('watermarkText').value || '© MyPhoto';
+            previewCtx.font = fontSize + 'px Arial';
+            const textWidth = previewCtx.measureText(text).width;
+            
+            x = Math.max(0, Math.min(x, previewCanvas.width - textWidth));
+            y = Math.max(fontSize, Math.min(y, previewCanvas.height));
+            
+            const newPosX = (x + textWidth / 2) / previewCanvas.width * 100;
+            const newPosY = y / previewCanvas.height * 100;
+            
+            document.getElementById('posX').value = Math.round(newPosX);
+            document.getElementById('posY').value = Math.round(newPosY);
+            document.getElementById('posXVal').textContent = Math.round(newPosX);
+            document.getElementById('posYVal').textContent = Math.round(newPosY);
+            
+            updatePreview();
+        });
+        
+        previewCanvas.addEventListener('mouseup', () => { isDraggingWatermark = false; });
+        previewCanvas.addEventListener('mouseleave', () => { isDraggingWatermark = false; });
+        
+        applyBtn.addEventListener('click', () => {
+            operationHistory.push({ 
+                text: document.getElementById('watermarkText').value, 
+                fontSize: parseInt(document.getElementById('fontSize').value), 
+                opacity: parseInt(document.getElementById('opacity').value), 
+                posX: parseInt(document.getElementById('posX').value), 
+                posY: parseInt(document.getElementById('posY').value) 
+            });
+            
+            const canvas = document.createElement('canvas');
+            canvas.width = baseImage.width;
+            canvas.height = baseImage.height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(baseImage, 0, 0);
+            
+            const fontSize = parseInt(document.getElementById('fontSize').value);
+            const opacity = parseInt(document.getElementById('opacity').value) / 100;
+            const text = document.getElementById('watermarkText').value || '© MyPhoto';
+            ctx.font = fontSize + 'px Arial';
+            ctx.globalAlpha = opacity;
+            ctx.fillStyle = 'white';
+            ctx.strokeStyle = 'black';
+            ctx.lineWidth = 2;
+            
+            const textWidth = ctx.measureText(text).width;
+            const padding = 20;
+            
+            let x = (canvas.width * posX) / 100;
+            let y = (canvas.height * posY) / 100;
+            
+            if (posX > 50) x -= textWidth + padding;
+            else x += padding;
+            
+            if (posY > 50) y -= padding;
+            else y += fontSize + padding;
+            
+            ctx.strokeText(text, x, y);
+            ctx.fillText(text, x, y);
+            ctx.globalAlpha = 1;
+            
+            resultImg.src = canvas.toDataURL('image/png');
+            resultImg.classList.remove('hidden');
+            resultPlaceholder.classList.add('hidden');
+            downloadBtn.href = canvas.toDataURL('image/png');
+            downloadBtn.download = 'watermarked-image.png';
+            downloadBtn.disabled = false;
+            downloadBtn.className = 'block text-center bg-secondary hover:bg-green-600 text-white font-semibold py-3 rounded-lg mt-4 transition cursor-pointer border-2 border-transparent hover:border-green-700';
+            updateResetBtn();
+        });
+        
+        resetBtn.addEventListener('click', () => {
+            if (operationHistory.length <= 1) return;
+            operationHistory.pop();
+            const lastState = operationHistory[operationHistory.length - 1];
+            document.getElementById('watermarkText').value = lastState.text;
+            document.getElementById('fontSize').value = lastState.fontSize;
+            document.getElementById('opacity').value = lastState.opacity;
+            document.getElementById('posX').value = lastState.posX;
+            document.getElementById('posY').value = lastState.posY;
+            document.getElementById('fontSizeVal').textContent = lastState.fontSize;
+            document.getElementById('opacityVal').textContent = lastState.opacity;
+            document.getElementById('posXVal').textContent = lastState.posX;
+            document.getElementById('posYVal').textContent = lastState.posY;
+            posX = lastState.posX;
+            posY = lastState.posY;
+            updatePreview();
+            downloadBtn.disabled = true;
+            downloadBtn.className = 'block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg mt-4 transition cursor-not-allowed border-2 border-transparent';
+            resultImg.classList.add('hidden');
+            resultPlaceholder.classList.remove('hidden');
+            updateResetBtn();
+        });
+        
+        function updateResetBtn() {
+            if (operationHistory.length > 1) {
+                resetBtn.disabled = false;
+                resetBtn.className = 'flex-1 bg-gray-500 hover:bg-gray-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer';
+            } else {
+                resetBtn.disabled = true;
+                resetBtn.className = 'flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed';
+            }
+        }
+        
+        window.addEventListener('resize', () => { if (baseImage) { resizePreviewCanvas(); updatePreview(); } });
+        lucide.createIcons();
+    </script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#11998e"/>
+      <stop offset="100%" style="stop-color:#38ef7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Color Wheel Basics</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Understanding RGB and complementary colors</text>
+  <rect x="400" y="100" r="150" fill="none" stroke="rgba(255,255,255,0.3)" stroke-width="2"/>
+  <circle cx="400" cy="250" r="140" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="400" cy="250" r="100" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="400" cy="250" r="60" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+  <circle cx="400" cy="110" r="15" fill="#FF6B6B"/>
+  <text x="400" y="145" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Red</text>
+  <circle cx="540" cy="250" r="15" fill="#FFE66D"/>
+  <text x="570" y="255" fill="white" font-family="Arial,sans-serif" font-size="12">Yellow</text>
+  <circle cx="400" cy="390" r="15" fill="#4ECDC4"/>
+  <text x="400" y="425" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Cyan</text>
+  <circle cx="260" cy="250" r="15" fill="#667eea"/>
+  <text x="220" y="255" fill="white" font-family="Arial,sans-serif" font-size="12">Blue</text>
+  <circle cx="310" cy="150" r="15" fill="#FF9F43"/>
+  <text x="295" y="140" fill="white" font-family="Arial,sans-serif" font-size="11">Orange</text>
+  <circle cx="490" cy="150" r="15" fill="#FFEAA7"/>
+  <text x="505" y="140" fill="white" font-family="Arial,sans-serif" font-size="11">Yellow</text>
+  <circle cx="540" cy="350" r="15" fill="#DDA0DD"/>
+  <text x="570" y="355" fill="white" font-family="Arial,sans-serif" font-size="11">Magenta</text>
+  <circle cx="260" cy="350" r="15" fill="#98D8C8"/>
+  <text x="220" y="355" fill="white" font-family="Arial,sans-serif" font-size="11">Teal</text>
+  <line x1="400" y1="110" x2="400" y2="390" stroke="rgba(255,255,255,0.2)" stroke-width="1" stroke-dasharray="4,4"/>
+  <line x1="260" y1="250" x2="540" y2="250" stroke="rgba(255,255,255,0.2)" stroke-width="1" stroke-dasharray="4,4"/>
+</svg>

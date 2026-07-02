@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Time Savings</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Manual vs Batch processing comparison</text>
+  <rect x="50" y="100" width="350" height="450" rx="12" fill="#FF6B6B" fill-opacity="0.1" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Manual Processing</text>
+  <text x="225" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="14">One image at a time</text>
+  <rect x="80" y="195" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="225" y="212" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">10 images × 30 sec each</text>
+  <rect x="80" y="225" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="225" y="242" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">= 5 minutes</text>
+  <rect x="80" y="260" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="225" y="277" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">100 images × 30 sec each</text>
+  <rect x="80" y="290" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="225" y="307" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">= 50 minutes!</text>
+  <rect x="80" y="325" width="290" height="60" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="225" y="350" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="10">Requires constant</text>
+  <text x="225" y="365" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="10">attention and repetition</text>
+  <rect x="450" y="100" width="350" height="450" rx="12" fill="#4ECDC4" fill-opacity="0.1" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="625" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Batch Processing</text>
+  <text x="625" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="14">All images at once</text>
+  <rect x="480" y="195" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="625" y="212" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">10 images in 15 seconds</text>
+  <rect x="480" y="225" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="625" y="242" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">= 15 seconds!</text>
+  <rect x="480" y="260" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="625" y="277" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="12">100 images in 60 seconds</text>
+  <rect x="480" y="290" width="290" height="25" rx="4" fill="rgba(255,255,255,0.1)"/>
+  <text x="625" y="307" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">= 1 minute!</text>
+  <rect x="480" y="325" width="290" height="60" rx="8" fill="#4ECDC4" fill-opacity="0.2"/>
+  <text x="625" y="350" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="10">Set it and forget it</text>
+  <text x="625" y="365" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="10">Process in background</text>
+</svg>

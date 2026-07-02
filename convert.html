@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Convert PNG to JPG Online Free — Image Format Converter (JPG, PNG, WebP, GIF)</title>
+    <meta name="description" content="Convert images between JPG, PNG, WebP, GIF and BMP formats online for free. 100% client-side processing, no upload needed.">
+    <link rel="canonical" href="https://image-tools-toolkit.pages.dev/convert.html">
+    <meta name="keywords" content="convert image format, jpg to png, png to jpg, image converter, format converter, webp converter">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://image-tools-toolkit.pages.dev/convert.html">
+    <meta property="og:title" content="Image Format Converter — Convert JPG, PNG, WebP">
+    <meta property="og:description" content="Convert image formats online. JPG, PNG, WebP, GIF, BMP conversion.">
+    <meta property="og:site_name" content="Image Tools Toolkit">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://image-tools-toolkit.pages.dev/convert.html">
+    <meta name="twitter:title" content="Image Format Converter — Convert JPG, PNG, WebP">
+    <meta name="twitter:description" content="Convert image formats online.">
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4777085562103932" crossorigin="anonymous"></script>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-QMYH6CFRKN"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-QMYH6CFRKN');
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = {
+    darkMode: 'class',
+    theme: {
+        extend: {
+            colors: {
+                primary: '#3b82f6',
+                secondary: '#10b981',
+                dark: '#0f172a'
+            }
+        }
+    }
+}</script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        body { font-family: system-ui, sans-serif; }
+        .drop-zone { border: 2px dashed #cbd5e1; transition: all 0.3s; }
+        .drop-zone.dragover { border-color: #3b82f6; background: #eff6ff; }
+        .dark .drop-zone { border-color: #475569; }
+        .dark .drop-zone.dragover { background: #1e293b; }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-dark text-gray-900 dark:text-white min-h-screen">
+    <header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="./index.html" class="text-2xl font-bold text-primary flex items-center gap-2">
+            <i data-lucide="image" class="w-7 h-7"></i>
+            Image Tools Toolkit
+        </a>
+        <div class="hidden md:flex items-center gap-4">
+            <a href="./compress.html" class="hover:text-primary transition">Compress</a>
+            <a href="./resize.html" class="hover:text-primary transition">Resize</a>
+            <a href="./crop.html" class="hover:text-primary transition">Crop</a>
+            <a href="./convert.html" class="hover:text-primary transition">Convert</a>
+            <a href="./rotate.html" class="hover:text-primary transition">Rotate</a>
+            <a href="./watermark.html" class="hover:text-primary transition">Watermark</a>
+            <a href="./effects.html" class="hover:text-primary transition">Effects</a>
+            <a href="./meme.html" class="hover:text-primary transition">Meme</a>
+            <a href="./blog/index.html" class="hover:text-primary transition">Blog</a>
+            <button id="darkModeToggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+        </div>
+        <div class="md:hidden flex items-center gap-2">
+            <button id="darkModeToggleMobile" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+            <button id="mobileMenuBtn" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Open menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden pb-4 px-4 space-y-2 border-t border-gray-200 dark:border-gray-700">
+        <a href="./compress.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Compress Image</a>
+        <a href="./resize.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Resize Image</a>
+        <a href="./crop.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Crop Image</a>
+        <a href="./convert.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Convert Format</a>
+        <a href="./rotate.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Rotate &amp; Flip</a>
+        <a href="./watermark.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Add Watermark</a>
+        <a href="./effects.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Image Effects</a>
+        <a href="./meme.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Meme Generator</a>
+        <a href="./blog/index.html" class="block px-4 py-2 text-primary font-medium hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Blog</a>
+    </div>
+</header>
+    <section class="bg-gray-100 dark:bg-gray-800 py-2">
+        <div class="container mx-auto px-4">
+            <nav class="text-sm flex items-center gap-2">
+                <a href="./index.html" class="text-primary hover:underline">Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-500">Convert</span>
+            </nav>
+        </div>
+    </section>
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <h1 class="text-3xl font-bold mb-2">Image Format Converter</h1>
+        <p class="text-gray-600 dark:text-gray-300 mb-8">Convert between JPG, PNG, WebP, GIF and BMP formats.</p>
+        <div id="dropZone" class="drop-zone rounded-lg p-12 text-center cursor-pointer mb-8">
+            <i data-lucide="arrow-right-left" class="w-16 h-16 mx-auto text-gray-400 mb-4"></i>
+            <p class="text-lg font-medium">Drop image here or click to select</p>
+            <input type="file" id="fileInput" accept="image/*" class="hidden">
+        </div>
+        <div id="controls" class="bg-white dark:bg-gray-800 rounded-lg shadow p-6 mb-8">
+            <div class="mb-4">
+                <label class="block font-medium mb-2">Output Format</label>
+                <select id="formatSelect" class="w-full border rounded px-3 py-2 dark:bg-gray-700 dark:border-gray-600">
+                    <option value="image/jpeg">JPG</option>
+                    <option value="image/png">PNG</option>
+                    <option value="image/webp">WebP</option>
+                    <option value="image/bmp">BMP</option>
+                </select>
+            </div>
+            <div id="qualityControl" class="mb-4">
+                <label class="block font-medium mb-2">Quality: <span id="qualityValue">90</span>%</label>
+                <input type="range" id="qualitySlider" min="10" max="100" value="90" class="w-full">
+            </div>
+            <p class="text-sm text-gray-600 dark:text-gray-300 mb-4">Original: <span id="originalInfo">-</span></p>
+            <div class="flex gap-4">
+                <button id="convertBtn" class="flex-1 bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed border-2 border-transparent" disabled>Convert</button>
+                <button id="resetBtn" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed" disabled>Reset</button>
+            </div>
+            <a id="downloadBtn" class="block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg mt-4 transition cursor-not-allowed border-2 border-transparent" disabled>Download Converted</a>
+        </div>
+        <div id="previewSection" class="mb-8">
+            <h2 class="text-xl font-semibold mb-4">Preview</h2>
+            <img id="convertedPreview" class="rounded-lg w-full max-w-md hidden" alt="Converted">
+            <div id="previewPlaceholder" class="bg-gray-200 dark:bg-gray-700 rounded-lg h-48 flex items-center justify-center text-gray-500">
+                Converted image will appear here
+            </div>
+        </div>
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">FAQ</h2>
+            <details class="mb-4 border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">Which format should I use?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">JPG for photos, PNG for transparent images, WebP for web (smallest size).</p>
+            </details>
+            <details class="border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">Is WebP better than JPG?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">Yes, WebP is typically 25-35% smaller than JPG at same quality. Supported by all modern browsers.</p>
+            </details>
+        </section>
+        <!-- Related Tools -->
+        <section class="mb-8 bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+            <h3 class="font-semibold mb-4">Related Tools</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <a href="./compress.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="compress" class="w-5 h-5 mx-auto mb-1"></i> Compress Image
+                </a>
+                <a href="./resize.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="arrow-expand" class="w-5 h-5 mx-auto mb-1"></i> Resize Image
+                </a>
+                <a href="./crop.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="scissors" class="w-5 h-5 mx-auto mb-1"></i> Crop Image
+                </a>
+                <a href="./watermark.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="shield" class="w-5 h-5 mx-auto mb-1"></i> Add Watermark
+                </a>
+            </div>
+        </section>
+
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4777085562103932" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </main>
+    <footer class="bg-white dark:bg-gray-800 border-t py-8 text-center text-sm text-gray-500">
+        <div class="container mx-auto px-4">
+            <p class="mb-4">&copy; 2026 Image Tools Toolkit</p>
+            <div class="flex justify-center gap-4">
+                <a href="./about.html" class="hover:text-primary">About</a>
+                <a href="./contact.html" class="hover:text-primary">Contact</a>
+                <a href="./privacy.html" class="hover:text-primary">Privacy</a>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const toggleBtn = document.getElementById('darkModeToggle');
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+        function toggleDarkMode() {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        }
+        if (toggleBtn) toggleBtn.addEventListener('click', toggleDarkMode);
+        const darkModeToggleMobile = document.getElementById('darkModeToggleMobile');
+        if (darkModeToggleMobile) darkModeToggleMobile.addEventListener('click', toggleDarkMode);
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const controls = document.getElementById('controls');
+        const formatSelect = document.getElementById('formatSelect');
+        const qualitySlider = document.getElementById('qualitySlider');
+        const qualityValue = document.getElementById('qualityValue');
+        const qualityControl = document.getElementById('qualityControl');
+        const convertBtn = document.getElementById('convertBtn');
+        const downloadBtn = document.getElementById('downloadBtn');
+        const resetBtn = document.getElementById('resetBtn');
+
+        let originalFile = null;
+        let operationHistory = [];
+
+        dropZone.addEventListener('click', () => fileInput.click());
+        dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('dragover'); });
+        dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+        dropZone.addEventListener('drop', (e) => { e.preventDefault(); dropZone.classList.remove('dragover'); if (e.dataTransfer.files.length) handleFile(e.dataTransfer.files[0]); });
+        fileInput.addEventListener('change', (e) => { if (e.target.files.length) handleFile(e.target.files[0]); });
+
+        function handleFile(file) {
+            originalFile = file;
+            document.getElementById('originalInfo').textContent = file.name + ' (' + formatBytes(file.size) + ', ' + file.type + ')';
+            operationHistory = [{ format: formatSelect.value, quality: parseInt(qualitySlider.value) }];
+            convertBtn.disabled = false;
+            convertBtn.className = 'flex-1 bg-primary hover:bg-blue-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer border-2 border-transparent hover:border-blue-700';
+            qualityControl.style.display = (formatSelect.value === 'image/jpeg' || formatSelect.value === 'image/webp') ? 'block' : 'none';
+            updateResetBtn();
+        }
+
+        formatSelect.addEventListener('change', () => {
+            qualityControl.style.display = (formatSelect.value === 'image/jpeg' || formatSelect.value === 'image/webp') ? 'block' : 'none';
+        });
+
+        qualitySlider.addEventListener('input', () => { qualityValue.textContent = qualitySlider.value; });
+
+        convertBtn.addEventListener('click', () => {
+            if (!originalFile) return alert('Upload an image first.');
+            operationHistory.push({ format: formatSelect.value, quality: parseInt(qualitySlider.value) });
+            const format = formatSelect.value;
+            const quality = parseInt(qualitySlider.value) / 100;
+            const img = new Image();
+            img.onload = () => {
+                const canvas = document.createElement('canvas');
+                canvas.width = img.width;
+                canvas.height = img.height;
+                const ctx = canvas.getContext('2d');
+                ctx.drawImage(img, 0, 0);
+                const ext = format.split('/')[1];
+                canvas.toBlob((blob) => {
+                    downloadBtn.href = URL.createObjectURL(blob);
+                    downloadBtn.download = originalFile.name.replace(/\.[^.]+$/, '') + '.' + ext;
+                    downloadBtn.disabled = false;
+                    downloadBtn.className = 'block text-center bg-secondary hover:bg-green-600 text-white font-semibold py-3 rounded-lg mt-4 transition cursor-pointer border-2 border-transparent hover:border-green-700';
+                    document.getElementById('convertedPreview').src = URL.createObjectURL(blob);
+                    document.getElementById('convertedPreview').classList.remove('hidden');
+                    document.getElementById('previewPlaceholder').classList.add('hidden');
+                    updateResetBtn();
+                }, format, quality);
+            };
+            img.src = URL.createObjectURL(originalFile);
+        });
+
+        resetBtn.addEventListener('click', () => {
+            if (operationHistory.length <= 1) return;
+            operationHistory.pop();
+            const lastState = operationHistory[operationHistory.length - 1];
+            formatSelect.value = lastState.format;
+            qualitySlider.value = lastState.quality;
+            qualityValue.textContent = lastState.quality;
+            qualityControl.style.display = (lastState.format === 'image/jpeg' || lastState.format === 'image/webp') ? 'block' : 'none';
+            downloadBtn.disabled = true;
+            downloadBtn.className = 'block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg mt-4 transition cursor-not-allowed border-2 border-transparent';
+            document.getElementById('convertedPreview').classList.add('hidden');
+            document.getElementById('previewPlaceholder').classList.remove('hidden');
+            updateResetBtn();
+        });
+
+        function updateResetBtn() {
+            if (operationHistory.length > 1) {
+                resetBtn.disabled = false;
+                resetBtn.className = 'flex-1 bg-gray-500 hover:bg-gray-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer';
+            } else {
+                resetBtn.disabled = true;
+                resetBtn.className = 'flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed';
+            }
+        }
+
+        function formatBytes(bytes) {
+            if (bytes < 1024) return bytes + ' B';
+            if (bytes < 1048576) return (bytes / 1024).toFixed(1) + ' KB';
+            return (bytes / 1048576).toFixed(1) + ' MB';
+        }
+        lucide.createIcons();
+    </script>
+</body>
+</html>

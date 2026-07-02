@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a9e"/>
+      <stop offset="100%" style="stop-color:#fecfef"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Fix Overexposed Photos</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Restore Details in Bright Areas</text>
+  <rect x="50" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <rect x="400" y="120" width="350" height="280" rx="16" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="225" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Overexposed</text>
+  <text x="575" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="24" font-weight="bold">Fixed</text>
+  <rect x="100" y="200" width="250" height="180" rx="8" fill="#FFFFE0"/>
+  <rect x="120" y="220" width="210" height="140" rx="4" fill="#FFFFFF"/>
+  <text x="225" y="295" text-anchor="middle" fill="rgba(0,0,0,0.3)" font-family="Arial,sans-serif" font-size="14">Burnt out</text>
+  <text x="225" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Lost details</text>
+  <text x="225" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Too bright</text>
+  <rect x="450" y="200" width="250" height="180" rx="8" fill="#4ECDC4"/>
+  <rect x="470" y="220" width="210" height="140" rx="4" fill="#FF6B6B"/>
+  <circle cx="575" cy="290" r="25" fill="rgba(255,255,255,0.2)"/>
+  <text x="575" y="295" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="12">Restored</text>
+  <text x="575" y="410" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">Visible details</text>
+  <text x="575" y="430" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="12">Natural colors</text>
+  <rect x="50" y="430" width="700" height="120" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="460" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Tools to Fix Overexposure</text>
+  <text x="200" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Exposure adjustment</text>
+  <text x="400" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Highlights recovery</text>
+  <text x="600" y="500" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">✓ Contrast control</text>
+</svg>

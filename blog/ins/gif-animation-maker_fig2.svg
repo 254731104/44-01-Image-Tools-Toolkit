@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a18cd1"/>
+      <stop offset="100%" style="stop-color:#fbc2eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Frame Rate Settings</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Control animation speed</text>
+  <rect x="50" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="160" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Slow</text>
+  <text x="160" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">5-10 FPS</text>
+  <text x="160" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Smooth transitions</text>
+  <text x="160" y="225" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Large file size</text>
+  <rect x="290" y="100" width="220" height="200" rx="12" fill="#4ECDC4" fill-opacity="0.2" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Normal</text>
+  <text x="400" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">15-20 FPS</text>
+  <text x="400" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Standard speed</text>
+  <text x="400" y="225" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Balanced size</text>
+  <rect x="530" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="640" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Fast</text>
+  <text x="640" y="165" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="12">25-30 FPS</text>
+  <text x="640" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Quick animations</text>
+  <text x="640" y="225" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Smaller file</text>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#11998e"/>
+      <stop offset="100%" style="stop-color:#38ef7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">HEIC vs JPG</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Format comparison for compatibility and quality</text>
+  <rect x="50" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">HEIC</text>
+  <text x="225" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="14">Apple's modern format</text>
+  <rect x="100" y="190" width="250" height="150" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="225" y="265" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="14">iPhone Photo</text>
+  <rect x="80" y="350" width="290" height="25" rx="4" fill="#4ECDC4"/>
+  <text x="225" y="367" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Small file size</text>
+  <rect x="80" y="375" width="290" height="25" rx="4" fill="#4ECDC4"/>
+  <text x="225" y="392" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">High quality</text>
+  <rect x="80" y="400" width="290" height="25" rx="4" fill="#FF6B6B"/>
+  <text x="225" y="417" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Limited compatibility</text>
+  <rect x="450" y="100" width="350" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="625" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">JPG</text>
+  <text x="625" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="14">Universal format</text>
+  <rect x="500" y="190" width="250" height="150" rx="8" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="625" y="265" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-family="Arial,sans-serif" font-size="14">Web Photo</text>
+  <rect x="480" y="350" width="290" height="25" rx="4" fill="#FF6B6B"/>
+  <text x="625" y="367" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Larger file size</text>
+  <rect x="480" y="375" width="290" height="25" rx="4" fill="#4ECDC4"/>
+  <text x="625" y="392" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Good quality</text>
+  <rect x="480" y="400" width="290" height="25" rx="4" fill="#4ECDC4"/>
+  <text x="625" y="417" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Universal compatibility</text>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#4facfe"/>
+      <stop offset="100%" style="stop-color:#00f2fe"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Advanced Techniques</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Professional compression methods</text>
+  <rect x="50" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="160" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Color Reduction</text>
+  <text x="160" y="165" text-anchor="middle" fill="#FF6B6B" font-family="Arial,sans-serif" font-size="12">Reduce colors</text>
+  <text x="160" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Smaller palette</text>
+  <rect x="290" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Metadata Stripping</text>
+  <text x="400" y="165" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="12">Remove EXIF data</text>
+  <text x="400" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">No visible quality loss</text>
+  <rect x="530" y="100" width="220" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="640" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Progressive JPEG</text>
+  <text x="640" y="165" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="12">Loads incrementally</text>
+  <text x="640" y="205" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Better user experience</text>
+</svg>

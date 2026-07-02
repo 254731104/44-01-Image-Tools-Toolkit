@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#11998e"/>
+      <stop offset="100%" style="stop-color:#38ef7d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Image Resizing</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Uniform scaling preserves all content</text>
+  <rect x="50" y="100" width="350" height="350" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Original Image</text>
+  <rect x="80" y="165" width="290" height="180" rx="8" fill="rgba(255,255,255,0.05)" stroke="#FF6B6B" stroke-width="2"/>
+  <circle cx="150" cy="235" r="25" fill="#4ECDC4"/>
+  <circle cx="225" cy="280" r="15" fill="#FFE66D"/>
+  <circle cx="300" cy="235" r="20" fill="#FF6B6B"/>
+  <text x="225" y="320" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">4000 × 3000 px</text>
+  <text x="225" y="340" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">Full content preserved</text>
+  <rect x="400" y="100" width="350" height="350" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="575" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Resized Image</text>
+  <rect x="460" y="205" width="180" height="135" rx="8" fill="rgba(255,255,255,0.05)" stroke="#4ECDC4" stroke-width="2"/>
+  <circle cx="515" cy="270" r="15" fill="#4ECDC4"/>
+  <circle cx="575" cy="305" r="9" fill="#FFE66D"/>
+  <circle cx="630" cy="270" r="12" fill="#FF6B6B"/>
+  <text x="575" y="355" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-family="Arial,sans-serif" font-size="10">1200 × 900 px</text>
+  <text x="575" y="375" text-anchor="middle" fill="#4ECDC4" font-family="Arial,sans-serif" font-size="10">All content still visible</text>
+  <path d="M 350 250 L 400 250" stroke="#FFE66D" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="375" y="240" text-anchor="middle" fill="#FFE66D" font-family="Arial,sans-serif" font-size="12" font-weight="bold">Scale Down</text>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#FFE66D"/>
+    </marker>
+  </defs>
+  <rect x="50" y="480" width="700" height="80" rx="10" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="515" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">Resizing preserves aspect ratio and all original content</text>
+</svg>

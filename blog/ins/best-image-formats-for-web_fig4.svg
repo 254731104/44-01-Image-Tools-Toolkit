@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#a8edea"/>
+      <stop offset="100%" style="stop-color:#fed6e3"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="50" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="28" font-weight="bold">Format Selection Guide</text>
+  <text x="400" y="75" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Choose the right format</text>
+  <rect x="50" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="160" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">JPEG</text>
+  <rect x="70" y="165" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="160" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Photos</text>
+  <text x="160" y="235" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Galleries</text>
+  <text x="160" y="255" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Backgrounds</text>
+  <rect x="290" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="400" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">PNG</text>
+  <rect x="310" y="165" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="400" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Logos</text>
+  <text x="400" y="235" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Icons</text>
+  <text x="400" y="255" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Transparent</text>
+  <rect x="530" y="100" width="220" height="450" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FFE66D" stroke-width="2"/>
+  <text x="640" y="140" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="16" font-weight="bold">WebP</text>
+  <rect x="550" y="165" width="180" height="100" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)"/>
+  <text x="640" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Everything</text>
+  <text x="640" y="235" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Optimal choice</text>
+  <text x="640" y="255" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="10">Best compression</text>
+</svg>

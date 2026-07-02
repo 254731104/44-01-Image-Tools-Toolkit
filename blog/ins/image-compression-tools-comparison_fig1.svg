@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#43e97b"/>
+      <stop offset="100%" style="stop-color:#38f9d7"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Tools Comparison</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Image Compression Software Face-Off</text>
+  <rect x="50" y="120" width="220" height="350" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="160" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Online</text>
+  <rect x="80" y="185" width="160" height="40" rx="8" fill="#4ECDC4"/>
+  <text x="160" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Free</text>
+  <rect x="80" y="240" width="160" height="40" rx="8" fill="#4ECDC4"/>
+  <text x="160" y="270" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">No install</text>
+  <rect x="80" y="295" width="160" height="40" rx="8" fill="#4ECDC4"/>
+  <text x="160" y="325" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Easy</text>
+  <rect x="80" y="350" width="160" height="40" rx="8" fill="#FF6B6B"/>
+  <text x="160" y="380" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Internet req</text>
+  <rect x="290" y="120" width="220" height="350" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="400" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">Desktop</text>
+  <rect x="320" y="185" width="160" height="40" rx="8" fill="#FF6B6B"/>
+  <text x="400" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Paid</text>
+  <rect x="320" y="240" width="160" height="40" rx="8" fill="#FF6B6B"/>
+  <text x="400" y="270" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Install req</text>
+  <rect x="320" y="295" width="160" height="40" rx="8" fill="#4ECDC4"/>
+  <text x="400" y="325" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Powerful</text>
+  <rect x="320" y="350" width="160" height="40" rx="8" fill="#4ECDC4"/>
+  <text x="400" y="380" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Offline</text>
+  <rect x="530" y="120" width="220" height="350" rx="12" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="640" y="165" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="20" font-weight="bold">API</text>
+  <rect x="560" y="185" width="160" height="40" rx="8" fill="#FF6B6B"/>
+  <text x="640" y="215" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Developer</text>
+  <rect x="560" y="240" width="160" height="40" rx="8" fill="#FF6B6B"/>
+  <text x="640" y="270" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Code req</text>
+  <rect x="560" y="295" width="160" height="40" rx="8" fill="#4ECDC4"/>
+  <text x="640" y="325" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Automated</text>
+  <rect x="560" y="350" width="160" height="40" rx="8" fill="#4ECDC4"/>
+  <text x="640" y="380" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="12">Batch</text>
+</svg>

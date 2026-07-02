@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#ff9a9e"/>
+      <stop offset="100%" style="stop-color:#fecfef"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <text x="400" y="60" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="32" font-weight="bold">Quick Tips</text>
+  <text x="400" y="90" text-anchor="middle" fill="rgba(255,255,255,0.7)" font-family="Arial,sans-serif" font-size="16">Best Practices for Instagram Images</text>
+  <rect x="50" y="120" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#FF6B6B" stroke-width="2"/>
+  <text x="225" y="160" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Optimize Before Upload</text>
+  <text x="225" y="195" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Use WebP format</text>
+  <text x="225" y="220" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Resize to 1080px</text>
+  <text x="225" y="245" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Compress to under 200KB</text>
+  <text x="225" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Keep aspect ratio</text>
+  <rect x="400" y="120" width="350" height="200" rx="12" fill="rgba(255,255,255,0.1)" stroke="#4ECDC4" stroke-width="2"/>
+  <text x="575" y="160" text-anchor="middle" fill="white" font-family="Arial,sans-serif" font-size="18" font-weight="bold">Avoid These Mistakes</text>
+  <text x="575" y="195" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Uploading RAW files</text>
+  <text x="575" y="220" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Using PNG for photos</text>
+  <text x="575" y="245" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Over-compressing images</text>
+  <text x="575" y="270" text-anchor="middle" fill="rgba(255,255,255,0.8)" font-family="Arial,sans-serif" font-size="14">âœ?Wrong aspect ratio</text>
+</svg>

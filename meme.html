@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Meme Generator — Create Memes Online with Custom Text & Fonts — Image Tools Toolkit</title>
+    <meta name="description" content="Create hilarious memes online for free. Add custom text, choose fonts, and adjust position. No signup required, 100% client-side processing.">
+    <link rel="canonical" href="https://image-tools-toolkit.pages.dev/meme.html">
+    <meta name="keywords" content="meme generator, create meme, meme maker, online meme creator, free meme tool, custom meme">
+    <meta name="robots" content="index, follow">
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://image-tools-toolkit.pages.dev/meme.html">
+    <meta property="og:title" content="Meme Generator — Create Memes Online for Free">
+    <meta property="og:description" content="Create hilarious memes with custom text, fonts, and layouts.">
+    <meta property="og:site_name" content="Image Tools Toolkit">
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:url" content="https://image-tools-toolkit.pages.dev/meme.html">
+    <meta name="twitter:title" content="Meme Generator — Create Memes Online for Free">
+    <meta name="twitter:description" content="Create hilarious memes with custom text.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Bungee&family=Caveat:wght@700&family=Chewy&family=Fjalla+One&family=Oswald:wght@700&family=Press+Start+2P&family=Roboto:wght@900&family=VT323&display=swap" rel="stylesheet">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = {
+        darkMode: 'class',
+        theme: {
+            extend: {
+                colors: {
+                    primary: '#3b82f6',
+                    secondary: '#10b981',
+                    dark: '#0f172a'
+                }
+            }
+        }
+    }</script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        body { font-family: system-ui, sans-serif; }
+        .drop-zone { border: 2px dashed #cbd5e1; transition: all 0.3s; }
+        .drop-zone.dragover { border-color: #3b82f6; background: #eff6ff; }
+        .dark .drop-zone { border-color: #475569; }
+        .dark .drop-zone.dragover { background: #1e293b; }
+        #previewCanvas { cursor: move; }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-dark text-gray-900 dark:text-white min-h-screen">
+    <header class="bg-white dark:bg-gray-800 shadow sticky top-0 z-50">
+    <nav class="container mx-auto px-4 py-4 flex justify-between items-center">
+        <a href="./index.html" class="text-2xl font-bold text-primary flex items-center gap-2">
+            <i data-lucide="image" class="w-7 h-7"></i>
+            Image Tools Toolkit
+        </a>
+        <div class="hidden md:flex items-center gap-4">
+            <a href="./compress.html" class="hover:text-primary transition">Compress</a>
+            <a href="./resize.html" class="hover:text-primary transition">Resize</a>
+            <a href="./crop.html" class="hover:text-primary transition">Crop</a>
+            <a href="./convert.html" class="hover:text-primary transition">Convert</a>
+            <a href="./rotate.html" class="hover:text-primary transition">Rotate</a>
+            <a href="./watermark.html" class="hover:text-primary transition">Watermark</a>
+            <a href="./effects.html" class="hover:text-primary transition">Effects</a>
+            <a href="./meme.html" class="hover:text-primary transition">Meme</a>
+            <a href="./blog/index.html" class="hover:text-primary transition">Blog</a>
+            <button id="darkModeToggle" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+        </div>
+        <div class="md:hidden flex items-center gap-2">
+            <button id="darkModeToggleMobile" class="p-2 rounded-full hover:bg-gray-200 dark:hover:bg-gray-700 transition">
+                <i data-lucide="sun" class="w-5 h-5 dark:hidden"></i>
+                <i data-lucide="moon" class="w-5 h-5 hidden dark:block"></i>
+            </button>
+            <button id="mobileMenuBtn" class="p-2 rounded-lg hover:bg-gray-200 dark:hover:bg-gray-700 transition" aria-label="Open menu">
+                <i data-lucide="menu" class="w-6 h-6"></i>
+            </button>
+        </div>
+    </nav>
+    <div id="mobileMenu" class="hidden md:hidden pb-4 px-4 space-y-2 border-t border-gray-200 dark:border-gray-700">
+        <a href="./compress.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Compress Image</a>
+        <a href="./resize.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Resize Image</a>
+        <a href="./crop.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Crop Image</a>
+        <a href="./convert.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Convert Format</a>
+        <a href="./rotate.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Rotate &amp; Flip</a>
+        <a href="./watermark.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Add Watermark</a>
+        <a href="./effects.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Image Effects</a>
+        <a href="./meme.html" class="block px-4 py-2 text-gray-700 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Meme Generator</a>
+        <a href="./blog/index.html" class="block px-4 py-2 text-primary font-medium hover:bg-gray-100 dark:hover:bg-gray-700 rounded-lg transition">Blog</a>
+    </div>
+</header>
+    <section class="bg-gray-100 dark:bg-gray-800 py-2">
+        <div class="container mx-auto px-4">
+            <nav class="text-sm flex items-center gap-2">
+                <a href="./index.html" class="text-primary hover:underline">Home</a>
+                <span class="text-gray-400">/</span>
+                <span class="text-gray-500">Meme Generator</span>
+            </nav>
+        </div>
+    </section>
+    <main class="container mx-auto px-4 py-8 max-w-4xl">
+        <h1 class="text-3xl font-bold mb-2">Meme Generator</h1>
+        <p class="text-gray-600 dark:text-gray-300 mb-8">Create viral memes with custom text, fonts, and layouts. Drag text anywhere you want!</p>
+        
+        <div id="dropZone" class="drop-zone rounded-lg p-12 text-center cursor-pointer mb-8">
+            <i data-lucide="smile" class="w-16 h-16 mx-auto text-gray-400 mb-4"></i>
+            <p class="text-lg font-medium">Drop meme image here or click to select</p>
+            <input type="file" id="fileInput" accept="image/*" class="hidden">
+        </div>
+        
+        <div id="controls" class="bg-white dark:bg-gray-800 rounded-lg shadow p-6 mb-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div>
+                    <label class="block font-medium mb-2">Top Text</label>
+                    <input type="text" id="topText" placeholder="TOP TEXT" class="w-full border rounded px-3 py-2 dark:bg-gray-700 dark:border-gray-600 uppercase">
+                </div>
+                <div>
+                    <label class="block font-medium mb-2">Bottom Text</label>
+                    <input type="text" id="bottomText" placeholder="BOTTOM TEXT" class="w-full border rounded px-3 py-2 dark:bg-gray-700 dark:border-gray-600 uppercase">
+                </div>
+            </div>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3 mb-4">
+                <div>
+                    <label class="block font-medium mb-1">Font Size: <span id="fontSizeVal">48</span>px</label>
+                    <input type="range" id="fontSize" min="16" max="120" value="48" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Font:</label>
+                    <select id="fontSelect" class="w-full border rounded px-3 py-2 dark:bg-gray-700 dark:border-gray-600">
+                        <option value="Impact, Arial Black, Arial, sans-serif">Impact</option>
+                        <option value="'Anton', Arial Black, sans-serif">Anton</option>
+                        <option value="'Bebas Neue', Arial Black, sans-serif">Bebas Neue</option>
+                        <option value="'Oswald', Arial, sans-serif">Oswald</option>
+                        <option value="'Roboto', Arial, sans-serif">Roboto</option>
+                        <option value="'Arial Black', Arial, sans-serif">Arial Black</option>
+                        <option value="'Bungee', Arial Black, sans-serif">Bungee</option>
+                        <option value="'Caveat', cursive">Caveat</option>
+                        <option value="'Chewy', cursive">Chewy</option>
+                        <option value="'Fjalla One', Arial, sans-serif">Fjalla One</option>
+                        <option value="'Press Start 2P', monospace">Press Start 2P</option>
+                        <option value="'VT323', monospace">VT323</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Text Color:</label>
+                    <input type="color" id="textColor" value="#ffffff" class="w-full h-10 rounded cursor-pointer">
+                </div>
+                <div>
+                    <label class="block font-medium mb-1">Stroke:</label>
+                    <input type="color" id="strokeColor" value="#000000" class="w-full h-10 rounded cursor-pointer">
+                </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-4">
+                <div>
+                    <label class="block font-medium mb-2">Top Text Y: <span id="topYVal">8</span>%</label>
+                    <input type="range" id="topY" min="2" max="45" value="8" class="w-full">
+                </div>
+                <div>
+                    <label class="block font-medium mb-2">Bottom Text Y: <span id="bottomYVal">92</span>%</label>
+                    <input type="range" id="bottomY" min="55" max="98" value="92" class="w-full">
+                </div>
+            </div>
+            <p class="text-xs text-gray-500 mb-4">💡 Tip: Drag text on the preview to adjust position manually.</p>
+            <div class="bg-gray-200 dark:bg-gray-700 rounded-lg h-64 flex items-center justify-center text-gray-500 mb-4 relative" id="previewContainer">
+                <div id="previewPlaceholder">Upload an image to preview meme</div>
+                <canvas id="previewCanvas" class="w-full hidden"></canvas>
+            </div>
+            <div class="flex gap-4">
+                <button id="resetBtn" class="flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed" disabled>Reset</button>
+                <button id="applyBtn" class="flex-1 bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed border-2 border-transparent" disabled>Generate Meme</button>
+            </div>
+            <a id="downloadBtn" class="block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg mt-4 transition cursor-not-allowed border-2 border-transparent" disabled>Download Meme</a>
+        </div>
+        
+        <div id="resultSection" class="mb-8">
+            <h2 class="text-xl font-semibold mb-4">Meme Preview</h2>
+            <img id="memePreview" class="rounded-lg w-full max-w-md hidden" alt="Meme Preview">
+            <div id="resultPlaceholder" class="bg-gray-200 dark:bg-gray-700 rounded-lg h-48 flex items-center justify-center text-gray-500">
+                Meme preview will appear here
+            </div>
+        </div>
+        
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">How to Create a Meme</h2>
+            <p class="text-gray-700 dark:text-gray-300 mb-4">Making a meme is easy. Follow these steps:</p>
+            <ol class="list-decimal pl-6 space-y-2 text-gray-700 dark:text-gray-300">
+                <li>Upload any image (popular meme templates work great, or upload your own photo)</li>
+                <li>Type your top text and bottom text</li>
+                <li>Adjust font size, colors, and stroke</li>
+                <li>Drag text to position or use sliders</li>
+                <li>Click "Generate Meme" and download</li>
+            </ol>
+            <div class="mt-4 p-4 bg-yellow-50 dark:bg-gray-800 rounded-lg">
+                <p class="text-sm text-gray-700 dark:text-gray-300"><strong>💡 Pro Tip:</strong> Classic meme fonts are Impact (white text with black stroke). This generator defaults to a similar look.</p>
+            </div>
+        </section>
+        
+        <section class="mb-8">
+            <h2 class="text-2xl font-bold mb-4">FAQ</h2>
+            <details class="mb-3 border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">Can I use popular meme templates?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">Yes! Upload any image from the internet or your device. Popular meme templates are available everywhere on the web.</p>
+            </details>
+            <details class="border rounded-lg p-4">
+                <summary class="font-semibold cursor-pointer">Are memes created here copyrighted?</summary>
+                <p class="mt-2 text-gray-600 dark:text-gray-300">You retain rights to text you add. However, the underlying image may belong to its creator. Use responsibly for personal and fair purposes.</p>
+            </details>
+        </section>
+        
+        <!-- Related Tools -->
+        <section class="mb-8 bg-gray-50 dark:bg-gray-800 rounded-lg p-6">
+            <h3 class="font-semibold mb-4">Related Tools</h3>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-3">
+                <a href="./resize.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="arrow-expand" class="w-5 h-5 mx-auto mb-1"></i> Resize Image
+                </a>
+                <a href="./crop.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="scissors" class="w-5 h-5 mx-auto mb-1"></i> Crop Image
+                </a>
+                <a href="./rotate.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="rotate-cw" class="w-5 h-5 mx-auto mb-1"></i> Rotate Image
+                </a>
+                <a href="./effects.html" class="p-3 bg-white dark:bg-gray-700 rounded hover:bg-gray-100 dark:hover:bg-gray-600 transition text-sm">
+                    <i data-lucide="sparkles" class="w-5 h-5 mx-auto mb-1"></i> Image Effects
+                </a>
+            </div>
+        </section>
+
+        <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-4777085562103932" data-ad-slot="1234567890" data-ad-format="auto" data-full-width-responsive="true"></ins>
+        <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+    </main>
+    
+    <footer class="bg-white dark:bg-gray-800 border-t py-8 text-center text-sm text-gray-500 mt-16">
+        <div class="container mx-auto px-4">
+            <p class="mb-4">&copy; 2026 Image Tools Toolkit</p>
+            <div class="flex justify-center gap-4">
+                <a href="./about.html" class="hover:text-primary">About</a>
+                <a href="./contact.html" class="hover:text-primary">Contact</a>
+                <a href="./privacy.html" class="hover:text-primary">Privacy</a>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const toggleBtn = document.getElementById('darkModeToggle');
+        const htmlEl = document.documentElement;
+        if (localStorage.getItem('theme') === 'dark') {
+            htmlEl.classList.add('dark');
+        } else {
+            htmlEl.classList.remove('dark');
+        }
+        function toggleDarkMode() {
+            htmlEl.classList.toggle('dark');
+            localStorage.setItem('theme', htmlEl.classList.contains('dark') ? 'dark' : 'light');
+        }
+        if (toggleBtn) toggleBtn.addEventListener('click', toggleDarkMode);
+        const darkModeToggleMobile = document.getElementById('darkModeToggleMobile');
+        if (darkModeToggleMobile) darkModeToggleMobile.addEventListener('click', toggleDarkMode);
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        if (mobileMenuBtn && mobileMenu) {
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+        
+        document.getElementById('fontSize').addEventListener('input', () => {
+            document.getElementById('fontSizeVal').textContent = document.getElementById('fontSize').value;
+            updatePreview();
+        });
+        
+        document.getElementById('topY').addEventListener('input', () => {
+            document.getElementById('topYVal').textContent = document.getElementById('topY').value;
+            updatePreview();
+        });
+        
+        document.getElementById('bottomY').addEventListener('input', () => {
+            document.getElementById('bottomYVal').textContent = document.getElementById('bottomY').value;
+            updatePreview();
+        });
+        
+        document.getElementById('topText').addEventListener('input', () => updatePreview());
+        document.getElementById('bottomText').addEventListener('input', () => updatePreview());
+        document.getElementById('fontSelect').addEventListener('change', () => updatePreview());
+        
+        let baseImage = null;
+        let previewCanvas = null;
+        let previewCtx = null;
+        let isDraggingTop = false;
+        let isDraggingBottom = false;
+        let dragOffsetY = 0;
+        
+        const dropZone = document.getElementById('dropZone');
+        const fileInput = document.getElementById('fileInput');
+        const previewContainer = document.getElementById('previewContainer');
+        const previewPlaceholder = document.getElementById('previewPlaceholder');
+        const applyBtn = document.getElementById('applyBtn');
+        const downloadBtn = document.getElementById('downloadBtn');
+        const resetBtn = document.getElementById('resetBtn');
+        const memePreview = document.getElementById('memePreview');
+        const resultPlaceholder = document.getElementById('resultPlaceholder');
+        let operationHistory = [];
+        
+        previewCanvas = document.getElementById('previewCanvas');
+        previewCtx = previewCanvas.getContext('2d');
+        
+        dropZone.addEventListener('click', () => fileInput.click());
+        dropZone.addEventListener('dragover', (e) => { e.preventDefault(); dropZone.classList.add('dragover'); });
+        dropZone.addEventListener('dragleave', () => dropZone.classList.remove('dragover'));
+        dropZone.addEventListener('drop', (e) => { e.preventDefault(); dropZone.classList.remove('dragover'); if (e.dataTransfer.files.length) loadImage(e.dataTransfer.files[0]); });
+        fileInput.addEventListener('change', (e) => { if (e.target.files.length) loadImage(e.target.files[0]); });
+        
+        function loadImage(file) {
+            const reader = new FileReader();
+            reader.onload = (e) => {
+                baseImage = new Image();
+                baseImage.onload = () => {
+                    operationHistory = [{ 
+                        topText: document.getElementById('topText').value, 
+                        bottomText: document.getElementById('bottomText').value, 
+                        fontSize: parseInt(document.getElementById('fontSize').value), 
+                        textColor: document.getElementById('textColor').value, 
+                        strokeColor: document.getElementById('strokeColor').value, 
+                        topY: parseInt(document.getElementById('topY').value), 
+                        bottomY: parseInt(document.getElementById('bottomY').value) 
+                    }];
+                    applyBtn.disabled = false;
+                    applyBtn.className = 'w-full bg-primary hover:bg-blue-600 text-white font-semibold py-3 px-4 rounded-lg transition cursor-pointer border-2 border-transparent hover:border-blue-700';
+                    resizePreviewCanvas();
+                    updatePreview();
+                    updateResetBtn();
+                };
+                baseImage.src = e.target.result;
+            };
+            reader.readAsDataURL(file);
+        }
+        
+        function resizePreviewCanvas() {
+            const maxWidth = previewContainer.clientWidth;
+            const maxHeight = previewContainer.clientHeight;
+            const imgRatio = baseImage.width / baseImage.height;
+            const containerRatio = maxWidth / maxHeight;
+            
+            if (imgRatio > containerRatio) {
+                previewCanvas.width = maxWidth;
+                previewCanvas.height = maxWidth / imgRatio;
+            } else {
+                previewCanvas.height = maxHeight;
+                previewCanvas.width = maxHeight * imgRatio;
+            }
+            
+            previewCanvas.classList.remove('hidden');
+            previewPlaceholder.classList.add('hidden');
+        }
+        
+        function updatePreview() {
+            if (!baseImage) return;
+            
+            const fs = parseInt(document.getElementById('fontSize').value);
+            const tc = document.getElementById('textColor').value;
+            const sc = document.getElementById('strokeColor').value;
+            const tt = document.getElementById('topText').value.toUpperCase();
+            const bt = document.getElementById('bottomText').value.toUpperCase();
+            const topY = parseInt(document.getElementById('topY').value);
+            const bottomY = parseInt(document.getElementById('bottomY').value);
+            const font = document.getElementById('fontSelect').value;
+            
+            previewCtx.clearRect(0, 0, previewCanvas.width, previewCanvas.height);
+            previewCtx.drawImage(baseImage, 0, 0, previewCanvas.width, previewCanvas.height);
+            
+            previewCtx.font = 'bold ' + fs + 'px ' + font;
+            previewCtx.fillStyle = tc;
+            previewCtx.strokeStyle = sc;
+            previewCtx.lineWidth = Math.round(fs / 8);
+            previewCtx.textAlign = 'center';
+            previewCtx.lineJoin = 'round';
+            
+            if (tt) {
+                const y = (previewCanvas.height * topY) / 100;
+                previewCtx.strokeText(tt, previewCanvas.width / 2, y);
+                previewCtx.fillText(tt, previewCanvas.width / 2, y);
+            }
+            if (bt) {
+                const y = (previewCanvas.height * bottomY) / 100;
+                previewCtx.strokeText(bt, previewCanvas.width / 2, y);
+                previewCtx.fillText(bt, previewCanvas.width / 2, y);
+            }
+        }
+        
+        previewCanvas.addEventListener('mousedown', (e) => {
+            const rect = previewCanvas.getBoundingClientRect();
+            const y = e.clientY - rect.top;
+            
+            const fs = parseInt(document.getElementById('fontSize').value);
+            const tt = document.getElementById('topText').value.toUpperCase();
+            const bt = document.getElementById('bottomText').value.toUpperCase();
+            const topY = parseInt(document.getElementById('topY').value);
+            const bottomY = parseInt(document.getElementById('bottomY').value);
+            
+            const topTextY = (previewCanvas.height * topY) / 100;
+            const bottomTextY = (previewCanvas.height * bottomY) / 100;
+            
+            if (tt && Math.abs(y - topTextY) < fs + 20) {
+                isDraggingTop = true;
+                dragOffsetY = y - topTextY;
+            } else if (bt && Math.abs(y - bottomTextY) < fs + 20) {
+                isDraggingBottom = true;
+                dragOffsetY = y - bottomTextY;
+            }
+        });
+        
+        previewCanvas.addEventListener('mousemove', (e) => {
+            if (!isDraggingTop && !isDraggingBottom) return;
+            
+            const rect = previewCanvas.getBoundingClientRect();
+            let y = e.clientY - rect.top - dragOffsetY;
+            const fs = parseInt(document.getElementById('fontSize').value);
+            
+            y = Math.max(fs, Math.min(y, previewCanvas.height));
+            
+            if (isDraggingTop) {
+                const newTopY = Math.min(45, Math.max(2, (y / previewCanvas.height) * 100));
+                document.getElementById('topY').value = Math.round(newTopY);
+                document.getElementById('topYVal').textContent = Math.round(newTopY);
+            } else {
+                const newBottomY = Math.min(98, Math.max(55, (y / previewCanvas.height) * 100));
+                document.getElementById('bottomY').value = Math.round(newBottomY);
+                document.getElementById('bottomYVal').textContent = Math.round(newBottomY);
+            }
+            
+            updatePreview();
+        });
+        
+        previewCanvas.addEventListener('mouseup', () => { isDraggingTop = false; isDraggingBottom = false; });
+        previewCanvas.addEventListener('mouseleave', () => { isDraggingTop = false; isDraggingBottom = false; });
+        
+        applyBtn.addEventListener('click', () => {
+            operationHistory.push({ 
+                topText: document.getElementById('topText').value, 
+                bottomText: document.getElementById('bottomText').value, 
+                fontSize: parseInt(document.getElementById('fontSize').value), 
+                textColor: document.getElementById('textColor').value, 
+                strokeColor: document.getElementById('strokeColor').value, 
+                topY: parseInt(document.getElementById('topY').value), 
+                bottomY: parseInt(document.getElementById('bottomY').value) 
+            });
+            
+            const canvas = document.createElement('canvas');
+            canvas.width = baseImage.width;
+            canvas.height = baseImage.height;
+            const ctx = canvas.getContext('2d');
+            ctx.drawImage(baseImage, 0, 0);
+            
+            const fs = parseInt(document.getElementById('fontSize').value);
+            const tc = document.getElementById('textColor').value;
+            const sc = document.getElementById('strokeColor').value;
+            const tt = document.getElementById('topText').value.toUpperCase();
+            const bt = document.getElementById('bottomText').value.toUpperCase();
+            const topY = parseInt(document.getElementById('topY').value);
+            const bottomY = parseInt(document.getElementById('bottomY').value);
+            const font = document.getElementById('fontSelect').value;
+            
+            ctx.font = 'bold ' + fs + 'px ' + font;
+            ctx.fillStyle = tc;
+            ctx.strokeStyle = sc;
+            ctx.lineWidth = Math.round(fs / 8);
+            ctx.textAlign = 'center';
+            ctx.lineJoin = 'round';
+            
+            if (tt) {
+                const y = (canvas.height * topY) / 100;
+                ctx.strokeText(tt, canvas.width / 2, y);
+                ctx.fillText(tt, canvas.width / 2, y);
+            }
+            if (bt) {
+                const y = (canvas.height * bottomY) / 100;
+                ctx.strokeText(bt, canvas.width / 2, y);
+                ctx.fillText(bt, canvas.width / 2, y);
+            }
+            
+            memePreview.src = canvas.toDataURL('image/png');
+            memePreview.classList.remove('hidden');
+            resultPlaceholder.classList.add('hidden');
+            downloadBtn.href = canvas.toDataURL('image/png');
+            downloadBtn.download = 'meme.png';
+            downloadBtn.disabled = false;
+            downloadBtn.className = 'block text-center bg-secondary hover:bg-green-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer border-2 border-transparent hover:border-green-700';
+            updateResetBtn();
+        });
+        
+        resetBtn.addEventListener('click', () => {
+            if (operationHistory.length <= 1) return;
+            operationHistory.pop();
+            const lastState = operationHistory[operationHistory.length - 1];
+            document.getElementById('topText').value = lastState.topText;
+            document.getElementById('bottomText').value = lastState.bottomText;
+            document.getElementById('fontSize').value = lastState.fontSize;
+            document.getElementById('textColor').value = lastState.textColor;
+            document.getElementById('strokeColor').value = lastState.strokeColor;
+            document.getElementById('topY').value = lastState.topY;
+            document.getElementById('bottomY').value = lastState.bottomY;
+            document.getElementById('fontSizeVal').textContent = lastState.fontSize;
+            document.getElementById('topYVal').textContent = lastState.topY;
+            document.getElementById('bottomYVal').textContent = lastState.bottomY;
+            updatePreview();
+            downloadBtn.disabled = true;
+            downloadBtn.className = 'block text-center bg-gray-300 dark:bg-gray-600 text-gray-500 dark:text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed border-2 border-transparent';
+            memePreview.classList.add('hidden');
+            resultPlaceholder.classList.remove('hidden');
+            updateResetBtn();
+        });
+        
+        function updateResetBtn() {
+            if (operationHistory.length > 1) {
+                resetBtn.disabled = false;
+                resetBtn.className = 'flex-1 bg-gray-500 hover:bg-gray-600 text-white font-semibold py-3 rounded-lg transition cursor-pointer';
+            } else {
+                resetBtn.disabled = true;
+                resetBtn.className = 'flex-1 bg-gray-200 dark:bg-gray-700 text-gray-400 font-semibold py-3 rounded-lg transition cursor-not-allowed';
+            }
+        }
+        
+        window.addEventListener('resize', () => { if (baseImage) { resizePreviewCanvas(); updatePreview(); } });
+        lucide.createIcons();
+    </script>
+</body>
+</html>
