@@ -1,0 +1,24 @@
+# Image Tools Toolkit
+
+> Eight free browser-based image utilities: compress, resize, crop, convert, rotate, watermark, effects and meme generator. No upload, all processing is local.
+
+Base URL: https://image-tools-toolkit.pages.dev/
+
+## About
+
+Eight free browser-based image utilities: compress, resize, crop, convert, rotate, watermark, effects and meme generator. No upload, all processing is local. All calculations run in the browser and no user data is transmitted.
+
+## Key resources
+
+- [Home](https://image-tools-toolkit.pages.dev/): the interactive tool and overview
+- [About](https://image-tools-toolkit.pages.dev/about.html): who builds this tool and how it is made
+- [FAQ](https://image-tools-toolkit.pages.dev/faq.html): frequently asked questions
+- [Privacy](https://image-tools-toolkit.pages.dev/privacy.html): data handling policy
+
+## Questions this site answers
+
+- How can I compress a JPEG without losing quality?
+- How do I resize a photo online for free?
+- Can I convert PNG to JPG without uploading?
+
+Last reviewed: 2026-12-17
